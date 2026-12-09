@@ -1,76 +1,27 @@
-# Visual Studio Code - Open Source ("Code - OSS")
-[![Feature Requests](https://img.shields.io/github/issues/microsoft/vscode/feature-request.svg)](https://github.com/microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc)
-[![Bugs](https://img.shields.io/github/issues/microsoft/vscode/bug.svg)](https://github.com/microsoft/vscode/issues?utf8=✓&q=is%3Aissue+is%3Aopen+label%3Abug)
+# StoneAge (SA)
 
-## The Repository
+StoneAge는 프로그래밍 수업과 코딩 실기시험을 위한 로컬 설치형 코드 에디터입니다. 학생이 평소처럼 IntelliSense, 터미널, Git, 디버거를 사용하면서 직접 코드를 작성하고, 감독관은 확인이 필요한 상황을 학생 화면에서 볼 수 있도록 설계하고 있습니다.
 
-This repository ("`Code - OSS`") is where we (Microsoft) develop the [Visual Studio Code](https://code.visualstudio.com) product together with the community. Not only do we work on code and issues here, but we also publish our [roadmap](https://github.com/microsoft/vscode/wiki/Roadmap), [monthly iteration plans](https://github.com/microsoft/vscode/wiki/Iteration-Plans), and our [endgame plans](https://github.com/microsoft/vscode/wiki/Running-the-Endgame). This source code is available to everyone under the standard [MIT license](https://github.com/microsoft/vscode/blob/main/LICENSE.txt).
+StoneAge는 Microsoft의 [Code - OSS 1.149.1](https://github.com/microsoft/vscode/releases/tag/1.149.1)을 기반으로 합니다.
 
-## Visual Studio Code
+## 수업과 시험에서의 동작 목표
 
-<p align="center">
-  <img alt="VS Code in action" src="https://github.com/user-attachments/assets/56af271c-949d-454c-a3ea-16188c063414">
-</p>
+- **편집 지원** — 타입과 멤버를 보여 주는 일반 IntelliSense 목록은 유지합니다. 내장 AI 채팅·에이전트와 편집 줄에 흐리게 나타나는 인라인 제안은 제한하며, 사용자 설정과 워크스페이스 설정에서도 같은 정책을 적용할 계획입니다.
+- **확장 관리** — 시작할 때 정적 HTTPS 주소에서 AI 확장 정책 목록을 확인하고, 설치하거나 활성화하는 확장에 목록의 비활성화 또는 경고 정책을 적용할 계획입니다.
+- **현장 점검** — 다음 중 한 가지가 감지되면 학생 화면에 **점검 요망**을 지속적으로 표시하도록 설계하고 있습니다.
 
-[Visual Studio Code](https://code.visualstudio.com) is a distribution of the `Code - OSS` repository with Microsoft-specific customizations released under a traditional [Microsoft product license](https://code.visualstudio.com/License/).
+| 점검 조건 | 예시 |
+|---|---|
+| SA 내부 편집 기록과 일치하지 않는 외부 소스 변경 | SA에서 열어 둔 파일을 다른 프로그램이 수정함 |
+| 짧은 시간 동안 대량 또는 여러 파일 변경 | 긴 코드 블록을 한 번에 붙여넣음 |
+| 알려진 AI 도구의 실행 또는 활성화 정황 | SA 내장 터미널의 명령 실행 이벤트에서 알려진 AI CLI 호출을 식별하거나 AI 확장이 활성화됨 |
 
-[Visual Studio Code](https://code.visualstudio.com) combines the simplicity of a code editor with what developers need for their core edit-build-debug cycle. It provides comprehensive code editing, navigation, and understanding support along with lightweight debugging, a rich extensibility model, and lightweight integration with existing tools.
+셸 통합이 켜진 SA 내장 터미널에서 알려진 AI CLI 명령을 실행하면 **점검 요망**을 표시할 계획입니다. 예를 들어 `codex`가 목록에 있을 때 `codex`를 직접 실행하면 점검 대상이며, `echo codex`로 이름만 출력하면 경고가 발생하지 않습니다. 로컬에는 발생 시각, 터미널 ID, 도구명, 감지 근거만 기록합니다. 입력·출력 전문과 명령 인수는 저장하지 않습니다. 셸 통합으로 명령을 식별할 수 없으면 감지 불가로 표시하며, 외부 터미널은 이 기능의 범위 밖입니다.
 
-Visual Studio Code is updated monthly with new features and bug fixes. You can download it for Windows, macOS, and Linux on the [Visual Studio Code website](https://code.visualstudio.com/Download). To get the latest releases every day, install the [Insiders build](https://code.visualstudio.com/insiders).
+포매터나 Git 작업도 여러 파일을 한꺼번에 바꿀 수 있습니다. 경고가 뜨면 감독관이 변경 내역과 학생의 설명을 함께 확인합니다. 부정행위 여부는 감독관이 판단합니다.
 
-## Contributing
+학생 코드와 점검 기록은 로컬에 보관하고, 학생 계정이나 중앙 수집 서버 없이 운영하는 것이 목표입니다. 앱은 학기에 맞춰 연 2회 정기 업데이트하고, 중대한 보안 문제는 긴급 패치를 검토합니다. AI 확장 목록은 앱과 별도로 갱신할 계획입니다.
 
-There are many ways in which you can participate in this project, for example:
+## 라이선스 및 고지
 
-* [Submit bugs and feature requests](https://github.com/microsoft/vscode/issues), and help us verify them as they are checked in
-* Review [source code changes](https://github.com/microsoft/vscode/pulls)
-* Review the [documentation](https://github.com/microsoft/vscode-docs) and make pull requests for anything from typos to new content.
-
-If you are interested in fixing issues and contributing directly to the codebase, please see the document [How to Contribute](https://github.com/microsoft/vscode/wiki/How-to-Contribute), which covers the following:
-
-* [How to build and run from source](https://github.com/microsoft/vscode/wiki/How-to-Contribute)
-* [The development workflow, including debugging and running tests](https://github.com/microsoft/vscode/wiki/How-to-Contribute#debugging)
-* [Coding guidelines](https://github.com/microsoft/vscode/wiki/Coding-Guidelines)
-* [Submitting pull requests](https://github.com/microsoft/vscode/wiki/How-to-Contribute#pull-requests)
-* [Finding an issue to work on](https://github.com/microsoft/vscode/wiki/How-to-Contribute#where-to-contribute)
-* [Contributing to translations](https://aka.ms/vscodeloc)
-
-## Feedback
-
-* Ask a question on [Stack Overflow](https://stackoverflow.com/questions/tagged/vscode)
-* [Request a new feature](CONTRIBUTING.md)
-* Upvote [popular feature requests](https://github.com/microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc)
-* [File an issue](https://github.com/microsoft/vscode/issues)
-* Connect with the extension author community on [GitHub Discussions](https://github.com/microsoft/vscode-discussions/discussions) or [Slack](https://aka.ms/vscode-dev-community)
-* Follow [@code](https://x.com/code) and let us know what you think!
-
-See our [wiki](https://github.com/microsoft/vscode/wiki/Feedback-Channels) for a description of each of these channels and information on some other available community-driven channels.
-
-## Related Projects
-
-Many of the core components and extensions to VS Code live in their own repositories on GitHub. For example, the [node debug adapter](https://github.com/microsoft/vscode-node-debug) and the [mono debug adapter](https://github.com/microsoft/vscode-mono-debug) repositories are separate from each other. For a complete list, please visit the [Related Projects](https://github.com/microsoft/vscode/wiki/Related-Projects) page on our [wiki](https://github.com/microsoft/vscode/wiki).
-
-## Bundled Extensions
-
-VS Code includes a set of built-in extensions located in the [extensions](extensions) folder, including grammars and snippets for many languages. Extensions that provide rich language support (inline suggestions, Go to Definition) for a language have the suffix `language-features`. For example, the `json` extension provides coloring for `JSON` and the `json-language-features` extension provides rich language support for `JSON`.
-
-## Development Container
-
-This repository includes a Visual Studio Code Dev Containers / GitHub Codespaces development container.
-
-* For [Dev Containers](https://aka.ms/vscode-remote/download/containers), use the **Dev Containers: Clone Repository in Container Volume...** command, which creates a Docker volume for better disk I/O on macOS and Windows.
-  * If you already have VS Code and Docker installed, you can also click [here](https://vscode.dev/redirect?url=vscode://ms-vscode-remote.remote-containers/cloneInVolume?url=https://github.com/microsoft/vscode) to get started. This will cause VS Code to automatically install the Dev Containers extension if needed, clone the source code into a container volume, and spin up a dev container for use.
-
-* For Codespaces, install the [GitHub Codespaces](https://marketplace.visualstudio.com/items?itemName=GitHub.codespaces) extension in VS Code, and use the **Codespaces: Create New Codespace** command.
-
-Docker / the Codespace should have at least **4 cores and 6 GB of RAM (8 GB recommended)** to run a full build. See the [development container README](.devcontainer/README.md) for more information.
-
-## Code of Conduct
-
-This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information, see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
-
-## License
-
-Copyright (c) Microsoft Corporation. All rights reserved.
-
-Licensed under the [MIT](LICENSE.txt) license.
+원본 Code - OSS 소스에는 Microsoft의 MIT 라이선스가 적용됩니다. [라이선스 전문](LICENSE.txt) · [서드파티 고지](ThirdPartyNotices.txt)

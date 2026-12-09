@@ -297,17 +297,10 @@ export class LifecycleMainService extends Disposable implements ILifecycleMainSe
 		};
 		electron.app.addListener('before-quit', beforeQuitListener);
 
-		// window-all-closed: an event that only fires when the last window
-		// was closed. We override this event to be in charge if app.quit()
-		// should be called or not.
+		// Closing the last window quits StoneAge on all platforms.
 		const windowAllClosedListener = () => {
 			this.trace('Lifecycle#app.on(window-all-closed)');
-
-			// Windows/Linux: we quit when all windows have closed
-			// Mac: we only quit when quit was requested
-			if (this._quitRequested || !isMacintosh) {
-				electron.app.quit();
-			}
+			electron.app.quit();
 		};
 		electron.app.addListener('window-all-closed', windowAllClosedListener);
 
@@ -466,9 +459,8 @@ export class LifecycleMainService extends Disposable implements ILifecycleMainSe
 			// clear window listeners
 			windowListeners.dispose();
 
-			// if there are no more code windows opened, fire the onWillShutdown event, unless
-			// we are on macOS where it is perfectly fine to close the last window and
-			// the application continues running (unless quit was actually requested)
+			// On macOS, a regular close starts shutdown through window-all-closed.
+			// An explicit quit can signal shutdown as soon as the last code window closes.
 			if (this.windowCounter === 0 && (!isMacintosh || this._quitRequested)) {
 				this.fireOnWillShutdown(ShutdownReason.QUIT);
 			}

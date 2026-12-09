@@ -78,6 +78,7 @@ export class GlobalCompositeBar extends Disposable {
 		super();
 
 		this.element = $('div');
+		this.element.appendChild($('.stoneage-wordmark', { 'aria-hidden': 'true' }, 'SA'));
 		const contextMenuAlignmentOptions = () => ({
 			anchorAlignment: configurationService.getValue('workbench.sideBar.location') === 'left' ? AnchorAlignment.RIGHT : AnchorAlignment.LEFT,
 			anchorAxisAlignment: AnchorAxisAlignment.HORIZONTAL
@@ -139,7 +140,7 @@ export class GlobalCompositeBar extends Disposable {
 
 	getHeight(actionHeight: number, actionGap: number): number {
 		const count = this.globalActivityActionBar.length();
-		return count * actionHeight + Math.max(0, count - 1) * actionGap;
+		return (count + 1) * actionHeight + count * actionGap;
 	}
 
 	getContextMenuActions(): IAction[] {

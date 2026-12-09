@@ -173,15 +173,8 @@ export class WindowsStateHandler extends Disposable {
 		this._register(this.windowsMainService.onDidDestroyWindow(window => this.onBeforeCloseWindow(window)));
 	}
 
-	// Note that onBeforeShutdown() and onBeforeCloseWindow() are fired in different order depending on the OS:
-	// - macOS: since the app will not quit when closing the last window, you will always first get
-	//          the onBeforeShutdown() event followed by N onBeforeCloseWindow() events for each window
-	// - other: on other OS, closing the last window will quit the app so the order depends on the
-	//          user interaction: closing the last window will first trigger onBeforeCloseWindow()
-	//          and then onBeforeShutdown(). Using the quit action however will first issue onBeforeShutdown()
-	//          and then onBeforeCloseWindow().
-	//
-	// Here is the behavior on different OS depending on action taken (Electron 1.7.x):
+	// Closing the last window fires onBeforeCloseWindow() before onBeforeShutdown().
+	// Using the quit action fires onBeforeShutdown() before onBeforeCloseWindow().
 	//
 	// Legend
 	// -  quit(N): quit application with N windows opened
@@ -194,7 +187,7 @@ export class WindowsStateHandler extends Disposable {
 	// 	-     quit(1): onBeforeShutdown(1), onBeforeCloseWindow(1, true)
 	// 	-     quit(2): onBeforeShutdown(2), onBeforeCloseWindow(2, true), onBeforeCloseWindow(2, true)
 	// 	-     quit(0): onBeforeShutdown(0)
-	// 	-    close(1): onBeforeCloseWindow(1, false)
+	// 	-    close(1): onBeforeCloseWindow(1, false), onBeforeShutdown(0)[last window]
 	//
 	// Windows
 	// 	-     quit(1): onBeforeShutdown(1), onBeforeCloseWindow(1, true)

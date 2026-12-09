@@ -61,6 +61,17 @@
 	margin-bottom: auto;
 }
 
+.monaco-workbench .activitybar > .content .stoneage-wordmark {
+	display: grid;
+	place-items: center;
+	width: var(--activity-bar-width, 48px);
+	height: var(--activity-bar-action-height, 48px);
+	margin-bottom: var(--activity-bar-action-gap, 0px);
+	color: var(--vscode-textLink-foreground);
+	font-size: 13px;
+	font-weight: 700;
+}
+
 /** Menu Bar */
 
 .monaco-workbench .activitybar .menubar {

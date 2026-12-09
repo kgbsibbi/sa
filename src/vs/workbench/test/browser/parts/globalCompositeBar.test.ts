@@ -46,15 +46,15 @@ suite('GlobalCompositeBar', () => {
 		};
 	}
 
-	test('counts only gaps between rendered actions', () => {
+	test('reserves height for the wordmark and gaps between rows', () => {
 		const bar = createGlobalBar(true);
 		const twoActions = bar.getHeight(36, 8);
 		bar.globalActivityActionBar.pull(0);
 		const oneAction = bar.getHeight(36, 8);
 		bar.globalActivityActionBar.clear();
-		const empty = bar.getHeight(36, 8);
+		const wordmarkOnly = bar.getHeight(36, 8);
 
-		assert.deepStrictEqual({ twoActions, oneAction, empty }, { twoActions: 80, oneAction: 36, empty: 0 });
+		assert.deepStrictEqual({ twoActions, oneAction, wordmarkOnly }, { twoActions: 124, oneAction: 80, wordmarkOnly: 36 });
 	});
 
 	test('reports size changes when Accounts is toggled, without duplicating actions', () => {
@@ -70,7 +70,7 @@ suite('GlobalCompositeBar', () => {
 		bar.toggleAccountsActivity();
 		bar.toggleAccountsActivity();
 
-		assert.deepStrictEqual({ heights, actions: bar.globalActivityActionBar.length() }, { heights: [80, 36, 80], actions: 2 });
+		assert.deepStrictEqual({ heights, actions: bar.globalActivityActionBar.length() }, { heights: [124, 80, 124], actions: 2 });
 	});
 
 	test('keeps a hidden Accounts action hidden when its preference is unchanged', () => {
@@ -80,7 +80,7 @@ suite('GlobalCompositeBar', () => {
 
 		bar.toggleAccountsActivity();
 
-		assert.deepStrictEqual({ heights, height: bar.getHeight(28, 0), actions: bar.globalActivityActionBar.length() }, { heights: [], height: 28, actions: 1 });
+		assert.deepStrictEqual({ heights, height: bar.getHeight(28, 0), actions: bar.globalActivityActionBar.length() }, { heights: [], height: 56, actions: 1 });
 	});
 });
 

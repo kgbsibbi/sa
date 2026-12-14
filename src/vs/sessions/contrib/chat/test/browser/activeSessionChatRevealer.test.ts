@@ -10,6 +10,8 @@ import { URI } from '../../../../../base/common/uri.js';
 import { upcastPartial } from '../../../../../base/test/common/mock.js';
 import { ensureNoDisposablesAreLeakedInTestSuite } from '../../../../../base/test/common/utils.js';
 import { TestInstantiationService } from '../../../../../platform/instantiation/test/common/instantiationServiceMock.js';
+import { IConfigurationService } from '../../../../../platform/configuration/common/configuration.js';
+import { TestConfigurationService } from '../../../../../platform/configuration/test/common/testConfigurationService.js';
 import { ILayoutService } from '../../../../../platform/layout/browser/layoutService.js';
 import { ILogService, NullLogService } from '../../../../../platform/log/common/log.js';
 import { IChatWidget, IChatWidgetService, IChatWidgetViewModelChangeEvent, IQuickChatService } from '../../../../../workbench/contrib/chat/browser/chat.js';
@@ -35,6 +37,7 @@ suite('ActiveSessionChatRevealer', () => {
 	 */
 	function createRevealer() {
 		const instantiationService = store.add(new TestInstantiationService());
+		instantiationService.stub(IConfigurationService, new TestConfigurationService());
 		const log = { focused: [] as string[], chatViewReveals: 0 };
 		instantiationService.stub(IEditorGroupsService, upcastPartial<IEditorGroupsService>({ groups: [] }));
 		instantiationService.stub(IViewsService, {});

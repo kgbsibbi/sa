@@ -19,6 +19,7 @@ import { localize } from '../../../../../nls.js';
 import { MenuId } from '../../../../../platform/actions/common/actions.js';
 import { IAgentHostEnablementService } from '../../../../../platform/agentHost/common/agentHostEnablementService.js';
 import { IConfigurationService } from '../../../../../platform/configuration/common/configuration.js';
+import { isStoneAgeChatDisabled } from '../../../../../platform/chat/common/chatSettings.js';
 import { IContextKeyService } from '../../../../../platform/contextkey/common/contextkey.js';
 import { IInstantiationService } from '../../../../../platform/instantiation/common/instantiation.js';
 import { ServiceCollection } from '../../../../../platform/instantiation/common/serviceCollection.js';
@@ -60,6 +61,7 @@ export class QuickChatService extends Disposable implements IQuickChatService {
 		@IChatService private readonly chatService: IChatService,
 		@IInstantiationService private readonly instantiationService: IInstantiationService,
 		@INotificationService private readonly notificationService: INotificationService,
+		@IConfigurationService private readonly configurationService: IConfigurationService,
 	) {
 		super();
 	}
@@ -81,6 +83,9 @@ export class QuickChatService extends Disposable implements IQuickChatService {
 	}
 
 	toggle(options?: IQuickChatOpenOptions): void {
+		if (isStoneAgeChatDisabled(this.configurationService)) {
+			return;
+		}
 		// If the input is already shown, hide it. This provides a toggle behavior of the quick
 		// pick. This should not happen when there is a query.
 		if (this.focused && !options?.query) {
@@ -99,6 +104,9 @@ export class QuickChatService extends Disposable implements IQuickChatService {
 	}
 
 	open(options?: IQuickChatOpenOptions): void {
+		if (isStoneAgeChatDisabled(this.configurationService)) {
+			return;
+		}
 		this.doOpen(options).catch(error => {
 			if (!isCancellationError(error)) {
 				this.notificationService.error(error);

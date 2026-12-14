@@ -10,6 +10,8 @@ import { Emitter, Event } from '../../../../../base/common/event.js';
 import { combinedDisposable, Disposable, IDisposable, toDisposable } from '../../../../../base/common/lifecycle.js';
 import { isEqual } from '../../../../../base/common/resources.js';
 import { URI } from '../../../../../base/common/uri.js';
+import { isStoneAgeChatDisabled } from '../../../../../platform/chat/common/chatSettings.js';
+import { IConfigurationService } from '../../../../../platform/configuration/common/configuration.js';
 import { ILayoutService } from '../../../../../platform/layout/browser/layoutService.js';
 import { ILogService } from '../../../../../platform/log/common/log.js';
 import { ACTIVE_GROUP, IEditorService, type PreferredGroup } from '../../../../services/editor/common/editorService.js';
@@ -57,6 +59,7 @@ export class ChatWidgetService extends Disposable implements IChatWidgetService 
 		@IChatService private readonly chatService: IChatService,
 		@ILogService private readonly logService: ILogService,
 		@IChatViewHostService private readonly chatViewHostService: IChatViewHostService,
+		@IConfigurationService private readonly configurationService: IConfigurationService,
 	) {
 		super();
 	}
@@ -89,6 +92,9 @@ export class ChatWidgetService extends Disposable implements IChatWidgetService 
 	}
 
 	async revealWidget(preserveFocus?: boolean): Promise<IChatWidget | undefined> {
+		if (isStoneAgeChatDisabled(this.configurationService)) {
+			return undefined;
+		}
 		for (const revealer of this._revealers) {
 			const widget = await revealer.revealWidget(preserveFocus);
 			if (widget) {
@@ -106,6 +112,9 @@ export class ChatWidgetService extends Disposable implements IChatWidgetService 
 	}
 
 	revealChatView(preserveFocus?: boolean): Promise<IChatWidget | undefined> {
+		if (isStoneAgeChatDisabled(this.configurationService)) {
+			return Promise.resolve(undefined);
+		}
 		return this.chatViewHostService.reveal(preserveFocus);
 	}
 
@@ -152,7 +161,7 @@ export class ChatWidgetService extends Disposable implements IChatWidgetService 
 	openSession(sessionResource: URI, target?: typeof ChatViewPaneTarget, options?: IChatEditorOptions, token?: CancellationToken): Promise<IChatWidget | undefined>;
 	openSession(sessionResource: URI, target?: PreferredGroup, options?: IChatEditorOptions, token?: CancellationToken): Promise<IChatWidget | undefined>;
 	async openSession(sessionResource: URI, target?: typeof ChatViewPaneTarget | PreferredGroup, options?: IChatEditorOptions, token = CancellationToken.None): Promise<IChatWidget | undefined> {
-		if (token.isCancellationRequested) {
+		if (token.isCancellationRequested || isStoneAgeChatDisabled(this.configurationService)) {
 			return undefined;
 		}
 		const t0 = Date.now();

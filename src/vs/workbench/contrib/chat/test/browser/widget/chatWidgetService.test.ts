@@ -14,6 +14,8 @@ import { URI } from '../../../../../../base/common/uri.js';
 import { upcastPartial } from '../../../../../../base/test/common/mock.js';
 import { ensureNoDisposablesAreLeakedInTestSuite } from '../../../../../../base/test/common/utils.js';
 import { TestInstantiationService } from '../../../../../../platform/instantiation/test/common/instantiationServiceMock.js';
+import { IConfigurationService } from '../../../../../../platform/configuration/common/configuration.js';
+import { TestConfigurationService } from '../../../../../../platform/configuration/test/common/testConfigurationService.js';
 import { ILayoutService } from '../../../../../../platform/layout/browser/layoutService.js';
 import { ILogService, NullLogService } from '../../../../../../platform/log/common/log.js';
 import { IEditorGroupsService } from '../../../../../services/editor/common/editorGroupsService.js';
@@ -48,6 +50,7 @@ suite('ChatWidgetService', () => {
 
 	test('only input-request routing prefers the full session over Inbox, preserving the submitting input context', () => {
 		const instantiationService = store.add(new TestInstantiationService());
+		instantiationService.stub(IConfigurationService, new TestConfigurationService());
 		instantiationService.stub(IEditorGroupsService, {});
 		instantiationService.stub(IViewsService, {});
 		instantiationService.stub(IQuickChatService, {});
@@ -112,6 +115,7 @@ suite('ChatWidgetService', () => {
 
 	test('shows what the Chat view would in the host of the Chat view\'s chats', async () => {
 		const instantiationService = store.add(new TestInstantiationService());
+		instantiationService.stub(IConfigurationService, new TestConfigurationService());
 		const calls: string[] = [];
 		instantiationService.stub(IEditorGroupsService, upcastPartial<IEditorGroupsService>({ groups: [] }));
 		instantiationService.stub(IViewsService, upcastPartial<IViewsService>({
@@ -146,6 +150,7 @@ suite('ChatWidgetService', () => {
 
 	test('revealWidget reuses a visible chat widget hosted outside of the chat view, such as the Agents window session chat', async () => {
 		const instantiationService = store.add(new TestInstantiationService());
+		instantiationService.stub(IConfigurationService, new TestConfigurationService());
 		const openedViews: string[] = [];
 		instantiationService.stub(IEditorGroupsService, { groups: [] });
 		instantiationService.stub(IViewsService, {
@@ -208,6 +213,7 @@ suite('ChatWidgetService', () => {
 
 		function setUp() {
 			const instantiationService = store.add(new TestInstantiationService());
+			instantiationService.stub(IConfigurationService, new TestConfigurationService());
 			const calls: string[] = [];
 			const createWidget = (sessionResource: URI | undefined) => upcastPartial<IChatWidget>({
 				visible: true,

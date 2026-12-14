@@ -15,6 +15,7 @@ import { IAgentHostConnectionsService } from '../../../../../../platform/agentHo
 import { IAgentHostEnablementService } from '../../../../../../platform/agentHost/common/agentHostEnablementService.js';
 import { CommandsRegistry } from '../../../../../../platform/commands/common/commands.js';
 import { IConfigurationService } from '../../../../../../platform/configuration/common/configuration.js';
+import { TestConfigurationService } from '../../../../../../platform/configuration/test/common/testConfigurationService.js';
 import { IDialogService } from '../../../../../../platform/dialogs/common/dialogs.js';
 import { TestInstantiationService } from '../../../../../../platform/instantiation/test/common/instantiationServiceMock.js';
 import { ILayoutService } from '../../../../../../platform/layout/browser/layoutService.js';
@@ -153,6 +154,7 @@ suite('Chat move actions', () => {
 			new NullLogService(),
 			// The Chat view, as the host of its chats
 			upcastPartial<IChatViewHostService>(new ChatViewPaneHost(viewsService, upcastPartial<IViewDescriptorService>({}), upcastPartial<IWorkbenchLayoutService>({}), upcastPartial<IProgressService>({}))),
+			new TestConfigurationService(),
 		));
 		store.add(widgetService.register(widget));
 		instantiationService.set(IChatWidgetService, widgetService);

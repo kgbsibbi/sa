@@ -3,7 +3,7 @@
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
-import { app, BrowserWindow, desktopCapturer, globalShortcut, powerMonitor, protocol, screen as electronScreen, session, Session, systemPreferences, WebFrameMain } from 'electron';
+import { app, BrowserWindow, desktopCapturer, globalShortcut, nativeImage, powerMonitor, protocol, screen as electronScreen, session, Session, systemPreferences, WebFrameMain } from 'electron';
 import { addUNCHostToAllowlist, disableUNCAccessRestrictions } from '../../base/node/unc.js';
 import { validatedIpcMain } from '../../base/parts/ipc/electron-main/ipcMain.js';
 import { hostname, release } from 'os';
@@ -708,6 +708,14 @@ export class CodeApplication extends Disposable {
 		this.logService.debug('args:', this.environmentMainService.args);
 		logNodeCompileCacheStatus(message => this.logService.info(message));
 
+		// Use the app artwork for the running Dock item as well as the bundle icon.
+		if (isMacintosh && app.dock) {
+			const dockIcon = nativeImage.createFromPath(join(this.environmentMainService.appRoot, 'resources/server/code-512.png'));
+			if (!dockIcon.isEmpty()) {
+				app.dock.setIcon(dockIcon);
+			}
+		}
+
 		// Associate the program with the app user model id so that Windows
 		// matches it with pinned taskbar shortcuts. Use a distinct id in
 		// portable mode to not interfere with a regularly installed version.
@@ -764,15 +772,13 @@ export class CodeApplication extends Disposable {
 		appInstantiationService.invokeFunction(accessor => this._register(new ErrorTelemetry(accessor.get(ILogService), accessor.get(ITelemetryService))));
 
 		// Agent Host
-		// Always instantiate the starter + manager. They are cheap (the
-		// constructors only register an IPC listener and emitters) and the agent
-		// host utility process is spawned lazily on the first window connection
-		// request. The renderer only requests a connection when the runtime is
-		// available and AI features are enabled there, which the main process
-		// cannot fully observe.
-		const agentHostStarter = appInstantiationService.createInstance(ElectronAgentHostStarter, { machineId, sqmId, devDeviceId });
-		// This manager self-disposes after its lifecycle join; CodeApplication disposes before later shutdown listeners run.
-		const agentHostProcessManager = appInstantiationService.createInstance(AgentHostProcessManager, agentHostStarter, process.platform);
+		// When permitted by the product, start the utility process lazily on the first window connection.
+		let agentHostProcessManager: AgentHostProcessManager | undefined;
+		if (!this.productService.disableBuiltInAI) {
+			const agentHostStarter = appInstantiationService.createInstance(ElectronAgentHostStarter, { machineId, sqmId, devDeviceId });
+			// The manager self-disposes after its lifecycle join.
+			agentHostProcessManager = appInstantiationService.createInstance(AgentHostProcessManager, agentHostStarter, process.platform);
+		}
 
 		// Metered connection telemetry
 		appInstantiationService.invokeFunction(accessor => {
@@ -823,7 +829,7 @@ export class CodeApplication extends Disposable {
 				...windows.map(window => window.ready()),
 				sharedProcessReady,
 				appInstantiationService.invokeFunction(accessor => accessor.get(ILocalPtyService).getLatency()),
-				agentHostProcessManager.start()
+				agentHostProcessManager?.start()
 			]);
 		}
 

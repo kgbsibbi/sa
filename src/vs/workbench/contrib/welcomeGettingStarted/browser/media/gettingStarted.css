@@ -5,9 +5,9 @@
 
 .file-icons-enabled .show-file-icons .vscode_getting_started_page-name-file-icon.file-icon::before {
 	content: ' ';
-	background-color: var(--vscode-textLink-foreground);
-	background-image: none;
-	mask: url('./welcome-tab-icon.svg') left center / 16px no-repeat;
+	background-color: transparent;
+	background-image: url('../../../../browser/media/code-icon.svg');
+	mask: none;
 }
 
 .monaco-workbench .part.editor > .content .gettingStartedContainer {

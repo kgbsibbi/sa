@@ -67,9 +67,19 @@
 	width: var(--activity-bar-width, 48px);
 	height: var(--activity-bar-action-height, 48px);
 	margin-bottom: var(--activity-bar-action-gap, 0px);
-	color: var(--vscode-textLink-foreground);
-	font-size: 13px;
+}
+
+.monaco-workbench .activitybar > .content .stoneage-wordmark > span {
+	display: grid;
+	place-items: center;
+	width: var(--activity-bar-icon-size, 24px);
+	aspect-ratio: 1;
+	border-radius: var(--vscode-cornerRadius-circle);
+	background-color: var(--vscode-activityBarBadge-background);
+	color: #fff;
+	font-size: max(9px, calc(var(--activity-bar-icon-size, 24px) / 2));
 	font-weight: 700;
+	line-height: 1;
 }
 
 /** Menu Bar */

@@ -3,7 +3,20 @@
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
+import { localize } from '../../../nls.js';
+import type { IConfigurationService } from '../../configuration/common/configuration.js';
+
 export const ChatAIDisabledSettingId = 'chat.disableAIFeatures';
+export const StoneAgeDisableBuiltInAIPolicyName = 'StoneAgeDisableBuiltInAI';
+
+export function isStoneAgeChatDisabled(configurationService: IConfigurationService): boolean {
+	return configurationService.inspect<boolean>(ChatAIDisabledSettingId).policyValue === true;
+}
+
+export function stoneAgeChatDisabledMessage(): string {
+	return localize('stoneAgeChatDisabled', "Built-in AI features are disabled in StoneAge.");
+}
+
 export const AGENTS_WINDOW_TITLE_BAR_ICONS_SETTING = 'chat.agentsWindowTitleBarIcons.enabled';
 export const AGENTS_WINDOW_SWITCHER_EXPAND_ON_HOVER_TREATMENT = 'sessionsOpenInEditorTitleBarExpandOnHover';
 

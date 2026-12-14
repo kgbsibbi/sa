@@ -86,7 +86,7 @@ export class ExtensionEnablementService extends Disposable implements IWorkbench
 		@IChatEntitlementService private readonly chatEntitlementService: IChatEntitlementService,
 		@IInstantiationService instantiationService: IInstantiationService,
 		@ILogService private readonly logService: ILogService,
-		@IProductService productService: IProductService
+		@IProductService private readonly productService: IProductService
 	) {
 		super();
 		this.storageManager = this._register(new StorageManager(storageService));
@@ -160,7 +160,7 @@ export class ExtensionEnablementService extends Disposable implements IWorkbench
 	}
 
 	private ensureChatExtensionInitialDisabledState(): void {
-		if (!this._chatExtensionId || this.environmentService.isSessionsWindow || this.environmentService.skipBuiltinExtensions?.some(id => id.toLowerCase() === this._chatExtensionId)) {
+		if (this.productService.disableBuiltInAI || !this._chatExtensionId || this.environmentService.isSessionsWindow || this.environmentService.skipBuiltinExtensions?.some(id => id.toLowerCase() === this._chatExtensionId)) {
 			return;
 		}
 
@@ -304,6 +304,10 @@ export class ExtensionEnablementService extends Disposable implements IWorkbench
 	}
 
 	private throwErrorIfCannotChangeWorkspaceEnablement(extension: IExtension): void {
+		if (this._isDisabledByProduct(extension)) {
+			this.throwErrorIfEnablementStateCannotBeChanged(extension, EnablementState.DisabledByEnvironment);
+		}
+
 		if (!this.hasWorkspace) {
 			throw new Error(localize('noWorkspace', "No workspace."));
 		}
@@ -452,6 +456,9 @@ export class ExtensionEnablementService extends Disposable implements IWorkbench
 	}
 
 	private _computeEnablementState(extension: IExtension, extensions: ReadonlyArray<IExtension>, workspaceType: WorkspaceType, computedEnablementStates?: Map<IExtension, EnablementState>): EnablementState {
+		if (this._isDisabledByProduct(extension)) {
+			return EnablementState.DisabledByEnvironment;
+		}
 		computedEnablementStates = computedEnablementStates ?? new Map<IExtension, EnablementState>();
 		let enablementState = computedEnablementStates.get(extension);
 		if (enablementState !== undefined) {
@@ -518,6 +525,11 @@ export class ExtensionEnablementService extends Disposable implements IWorkbench
 
 		computedEnablementStates.set(extension, enablementState);
 		return enablementState;
+	}
+
+	private _isDisabledByProduct(extension: IExtension): boolean {
+		const id = extension.identifier.id.toLowerCase();
+		return this.productService.disableBuiltInAI === true && (id === this._chatExtensionId || id === this._completionsExtensionId);
 	}
 
 	private _isDisabledInEnv(extension: IExtension): boolean {

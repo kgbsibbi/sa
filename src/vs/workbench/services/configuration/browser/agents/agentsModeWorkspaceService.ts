@@ -122,12 +122,13 @@ export class AgentsModeWorkspaceService extends Disposable implements IEditableW
 	 * {@link AGENTS_MODE_ENABLED_SETTING}.
 	 */
 	static supportsAgentsMode(
-		productService: Pick<IProductService, 'quality'>,
+		productService: Pick<IProductService, 'quality' | 'disableBuiltInAI'>,
 		environmentService: Pick<IWorkbenchEnvironmentService, 'remoteAuthority' | 'isExtensionDevelopment' | 'isSessionsWindow'>,
 		configurationService: Pick<IConfigurationService, 'getValue'>,
 		hasBackupPath: boolean,
 	): boolean {
-		return AgentsModeWorkspaceService.isAvailableInQuality(productService.quality)
+		return !productService.disableBuiltInAI
+			&& AgentsModeWorkspaceService.isAvailableInQuality(productService.quality)
 			&& !environmentService.remoteAuthority
 			&& !environmentService.isExtensionDevelopment
 			&& !environmentService.isSessionsWindow

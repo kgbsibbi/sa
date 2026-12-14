@@ -27,6 +27,7 @@ import { localize, localize2 } from '../../../../../nls.js';
 import { Action2, ICommandPaletteOptions, MenuId, MenuRegistry, registerAction2 } from '../../../../../platform/actions/common/actions.js';
 import { CommandsRegistry, ICommandService } from '../../../../../platform/commands/common/commands.js';
 import { ConfigurationTarget, IConfigurationService } from '../../../../../platform/configuration/common/configuration.js';
+import { isStoneAgeChatDisabled, stoneAgeChatDisabledMessage } from '../../../../../platform/chat/common/chatSettings.js';
 import { ContextKeyExpr, ContextKeyExpression, IContextKeyService } from '../../../../../platform/contextkey/common/contextkey.js';
 import { IsLinuxContext, IsWindowsContext } from '../../../../../platform/contextkey/common/contextkeys.js';
 import { IDialogService } from '../../../../../platform/dialogs/common/dialogs.js';
@@ -351,6 +352,11 @@ abstract class OpenChatGlobalAction extends Action2 {
 	}
 
 	override async run(accessor: ServicesAccessor, opts?: string | IChatViewOpenOptions): Promise<IChatAgentResult & { type?: 'confirmation' } | undefined> {
+		const configurationService = accessor.get(IConfigurationService);
+		if (isStoneAgeChatDisabled(configurationService)) {
+			accessor.get(INotificationService).info(stoneAgeChatDisabledMessage());
+			return;
+		}
 		opts = typeof opts === 'string' ? { query: opts } : opts;
 
 		const widgetService = accessor.get(IChatWidgetService);
@@ -372,8 +378,6 @@ abstract class OpenChatGlobalAction extends Action2 {
 		const languageModelService = accessor.get(ILanguageModelsService);
 		const scmService = accessor.get(ISCMService);
 		const logService = accessor.get(ILogService);
-		const configurationService = accessor.get(IConfigurationService);
-
 		let chatWidget = widgetService.lastFocusedWidget;
 		// When this was invoked to switch to a mode via keybinding, and some chat widget is focused, use that one.
 		// Otherwise, open the view.

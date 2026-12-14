@@ -124,6 +124,7 @@ export interface IProductConfiguration {
 
 	readonly nameShort: string;
 	readonly nameLong: string;
+	readonly disableBuiltInAI?: boolean;
 
 	readonly win32AppUserModelId?: string;
 	readonly win32MutexName?: string;

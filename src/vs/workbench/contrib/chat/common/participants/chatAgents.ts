@@ -17,6 +17,7 @@ import { ThemeIcon } from '../../../../../base/common/themables.js';
 import { URI } from '../../../../../base/common/uri.js';
 import { Command } from '../../../../../editor/common/languages.js';
 import type { MessageOrigin } from '../../../../../platform/agentHost/common/state/protocol/state.js';
+import { isStoneAgeChatDisabled, stoneAgeChatDisabledMessage } from '../../../../../platform/chat/common/chatSettings.js';
 import { IConfigurationService } from '../../../../../platform/configuration/common/configuration.js';
 import { ContextKeyExpr, IContextKey, IContextKeyService } from '../../../../../platform/contextkey/common/contextkey.js';
 import { ExtensionIdentifier } from '../../../../../platform/extensions/common/extensions.js';
@@ -539,6 +540,9 @@ export class ChatAgentService extends Disposable implements IChatAgentService {
 	}
 
 	async invokeAgent(id: string, request: IChatAgentRequest, progress: (parts: IChatProgress[]) => void, history: IChatAgentHistoryEntry[], token: CancellationToken): Promise<IChatAgentResult> {
+		if (isStoneAgeChatDisabled(this.configurationService)) {
+			throw new Error(stoneAgeChatDisabledMessage());
+		}
 		markChat(request.sessionResource, ChatPerfMark.AgentWillInvoke);
 		const data = this._agents.get(id);
 		if (!data?.impl) {

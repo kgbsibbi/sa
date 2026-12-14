@@ -21,6 +21,10 @@ import { FilePolicyService } from '../../../policy/common/filePolicyService.js';
 import { runWithFakedTimers } from '../../../../base/test/common/timeTravelScheduler.js';
 import { ensureNoDisposablesAreLeakedInTestSuite } from '../../../../base/test/common/utils.js';
 import { PolicyCategory } from '../../../../base/common/policy.js';
+import { ResourceMap } from '../../../../base/common/map.js';
+import { StoneAgeDisableBuiltInAIPolicyName } from '../../../chat/common/chatSettings.js';
+import { StoneAgeChatPolicyService } from '../../../chat/common/stoneAgeChatPolicyService.js';
+import { Configuration, ConfigurationModel } from '../../common/configurationModels.js';
 
 class TestPolicyService extends AbstractPolicyService {
 
@@ -136,6 +140,11 @@ suite('PolicyConfiguration', () => {
 			'nonPolicy.setting': {
 				'type': 'boolean',
 				'default': true
+			},
+			'policy.stoneAgeChatDisabled': {
+				'type': 'boolean',
+				'default': false,
+				'policyReference': { name: StoneAgeDisableBuiltInAIPolicyName }
 			}
 		}
 	};
@@ -149,6 +158,24 @@ suite('PolicyConfiguration', () => {
 		fileService = createInMemoryFileService(disposables, policyFile.scheme);
 		policyService = disposables.add(new FilePolicyService(policyFile, fileService, new NullLogService()));
 		testObject = disposables.add(new PolicyConfiguration(defaultConfiguration, policyService, new NullLogService()));
+	});
+
+	test('StoneAge product policy overrides user, workspace, and in-memory settings', async () => {
+		const logService = new NullLogService();
+		const productPolicy = disposables.add(new StoneAgeChatPolicyService());
+		const policy = disposables.add(new PolicyConfiguration(defaultConfiguration, productPolicy, logService));
+		const policyModel = await policy.initialize();
+		const overrides = ConfigurationModel.createEmptyModel(logService);
+		const key = 'policy.stoneAgeChatDisabled';
+		overrides.setValue(key, false);
+		const configuration = new Configuration(defaultConfiguration.configurationModel, policyModel, ConfigurationModel.createEmptyModel(logService), overrides, ConfigurationModel.createEmptyModel(logService), overrides, new ResourceMap(), ConfigurationModel.createEmptyModel(logService), new ResourceMap(), logService);
+		configuration.updateValue(key, false);
+
+		assert.deepStrictEqual({
+			effective: configuration.getValue(key, {}, undefined),
+			policy: productPolicy.serialize()[StoneAgeDisableBuiltInAIPolicyName]?.value,
+			unrelated: configuration.getValue('nonPolicy.setting', {}, undefined)
+		}, { effective: true, policy: true, unrelated: true });
 	});
 
 	test('initialize: submits included and excluded policy definitions together', async () => {

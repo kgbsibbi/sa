@@ -57,7 +57,7 @@ import { EditorResourceAccessor, SideBySideEditor } from '../../../../common/edi
 import { INotificationService } from '../../../../../platform/notification/common/notification.js';
 import { ILogService } from '../../../../../platform/log/common/log.js';
 import { IOpenerService } from '../../../../../platform/opener/common/opener.js';
-import { AGENTS_WINDOW_SWITCHER_EXPAND_ON_HOVER_TREATMENT, AGENTS_WINDOW_TITLE_BAR_ICONS_SETTING } from '../../../../../platform/chat/common/chatSettings.js';
+import { AGENTS_WINDOW_SWITCHER_EXPAND_ON_HOVER_TREATMENT, AGENTS_WINDOW_TITLE_BAR_ICONS_SETTING, isStoneAgeChatDisabled, stoneAgeChatDisabledMessage } from '../../../../../platform/chat/common/chatSettings.js';
 import { observeAgentsWindowTitleBarIconExposure } from '../../../../../platform/chat/browser/agentsWindowTitleBarIcons.js';
 import { IStorageService, StorageScope, StorageTarget } from '../../../../../platform/storage/common/storage.js';
 import { IWorkbenchAssignmentService } from '../../../../services/assignment/common/assignmentService.js';
@@ -77,6 +77,9 @@ const COPILOT_HARNESS_INTRODUCTION_IGNORED_STORAGE_KEY = 'chat.agentsParallelWor
 const openInAgentsWindowIcon = registerIcon('open-in-agents-window', Codicon.agent, localize('openInAgentsWindowIcon', "Icon for the Open in Agents Window button in the title bar."));
 
 function ensureAgentModeEnabled(configurationService: IConfigurationService): void {
+	if (isStoneAgeChatDisabled(configurationService)) {
+		throw new Error(stoneAgeChatDisabledMessage());
+	}
 	if (configurationService.getValue<boolean>(ChatConfiguration.AgentEnabled) === false) {
 		throw new Error(localize('agentsWindow.agentModeDisabled', "The Agents window is unavailable because agent mode is disabled."));
 	}

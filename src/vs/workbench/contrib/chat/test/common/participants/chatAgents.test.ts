@@ -4,12 +4,16 @@
  *--------------------------------------------------------------------------------------------*/
 
 import assert from 'assert';
+import { CancellationToken } from '../../../../../../base/common/cancellation.js';
+import { URI } from '../../../../../../base/common/uri.js';
 import { ensureNoDisposablesAreLeakedInTestSuite } from '../../../../../../base/test/common/utils.js';
 import { ContextKeyExpression } from '../../../../../../platform/contextkey/common/contextkey.js';
 import { ExtensionIdentifier } from '../../../../../../platform/extensions/common/extensions.js';
 import { MockContextKeyService } from '../../../../../../platform/keybinding/test/common/mockKeybindingService.js';
 import { ChatAgentService, IChatAgentData, IChatAgentImplementation } from '../../../common/participants/chatAgents.js';
 import { TestConfigurationService } from '../../../../../../platform/configuration/test/common/testConfigurationService.js';
+import { ChatAIDisabledSettingId } from '../../../../../../platform/chat/common/chatSettings.js';
+import { ChatAgentLocation } from '../../../common/constants.js';
 
 const testAgentId = 'testAgent';
 const testAgentData: IChatAgentData = {
@@ -80,6 +84,29 @@ suite('ChatAgents', function () {
 			invoke: async () => { return {}; },
 			provideFollowups: async () => { return []; },
 		};
+
+		test('does not invoke a registered agent when the StoneAge policy is enabled', async () => {
+			const configuration = new class extends TestConfigurationService {
+				override inspect<T>(key: string) {
+					const setting = super.inspect<T>(key);
+					return key === ChatAIDisabledSettingId ? { ...setting, policyValue: true as T } : setting;
+				}
+			};
+			const blockedService = store.add(new ChatAgentService(contextKeyService, configuration));
+			store.add(blockedService.registerAgent(testAgentId, testAgentData));
+			store.add(blockedService.registerAgentImplementation(testAgentId, {
+				invoke: async () => assert.fail('A disabled agent was invoked')
+			}));
+
+			await assert.rejects(blockedService.invokeAgent(testAgentId, {
+				sessionResource: URI.parse('test:/chat'),
+				requestId: 'request',
+				agentId: testAgentId,
+				message: 'test',
+				variables: { variables: [] },
+				location: ChatAgentLocation.Chat
+			}, () => { }, [], CancellationToken.None), /disabled in StoneAge/);
+		});
 
 		test('should register an agent implementation', () => {
 			store.add(chatAgentService.registerAgent(testAgentId, testAgentData));

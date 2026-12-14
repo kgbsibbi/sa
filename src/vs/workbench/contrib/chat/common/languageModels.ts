@@ -35,6 +35,7 @@ import { ILogService } from '../../../../platform/log/common/log.js';
 import { INotificationService, NeverShowAgainScope } from '../../../../platform/notification/common/notification.js';
 import { IOpenerService } from '../../../../platform/opener/common/opener.js';
 import { IProductService } from '../../../../platform/product/common/productService.js';
+import { stoneAgeChatDisabledMessage } from '../../../../platform/chat/common/chatSettings.js';
 import { asJson, IRequestService } from '../../../../platform/request/common/request.js';
 import { IQuickInputService, IQuickPickItem, QuickInputHideReason } from '../../../../platform/quickinput/common/quickInput.js';
 import { ISecretStorageService } from '../../../../platform/secrets/common/secrets.js';
@@ -1711,6 +1712,9 @@ export class LanguageModelsService implements ILanguageModelsService {
 	}
 
 	async sendChatRequest(modelId: string, from: ExtensionIdentifier | undefined, messages: IChatMessage[], options: ILanguageModelChatRequestOptions, token: CancellationToken): Promise<ILanguageModelChatResponse> {
+		if (this._productService.disableBuiltInAI) {
+			throw new Error(stoneAgeChatDisabledMessage());
+		}
 		const metadata = this._modelCache.get(modelId);
 		const provider = this._providers.get(metadata?.vendor || '');
 		if (!provider) {

@@ -45,7 +45,7 @@ suite('LanguageModels', function () {
 	const store = new DisposableStore();
 	const activationEvents = new Set<string>();
 
-	function createLanguageModelsService(storageService: IStorageService, userDataProfileService: IUserDataProfileService = new TestUserDataProfileService()): LanguageModelsService {
+	function createLanguageModelsService(storageService: IStorageService, userDataProfileService: IUserDataProfileService = new TestUserDataProfileService(), productService: IProductService = new class extends mock<IProductService>() { override readonly version = '1.100.0'; }): LanguageModelsService {
 		return new LanguageModelsService(
 			new class extends mock<IExtensionService>() {
 				override activateByEvent(name: string) {
@@ -64,7 +64,7 @@ suite('LanguageModels', function () {
 			},
 			new class extends mock<IQuickInputService>() { },
 			new TestSecretStorageService(),
-			new class extends mock<IProductService>() { override readonly version = '1.100.0'; },
+			productService,
 			new class extends mock<IRequestService>() { },
 			new TestNotificationService(),
 			NullOpenerService,
@@ -233,6 +233,14 @@ suite('LanguageModels', function () {
 		await Promise.all([running, ...waiting]);
 
 		assert.strictEqual(resolutions, 2);
+	});
+
+	test('StoneAge rejects direct language model requests', async () => {
+		languageModels.dispose();
+		languageModels = createLanguageModelsService(store.add(new TestStorageService()), undefined, new class extends mock<IProductService>() {
+			override readonly disableBuiltInAI = true;
+		});
+		await assert.rejects(languageModels.sendChatRequest('actual-lm', undefined, [], {}, CancellationToken.None), /disabled in StoneAge/);
 	});
 
 	test('sendChatRequest returns a response-stream', async function () {

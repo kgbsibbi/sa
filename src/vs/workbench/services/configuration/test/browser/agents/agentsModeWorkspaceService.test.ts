@@ -474,6 +474,7 @@ suite('AgentsModeWorkspaceService', () => {
 
 		const supported = {
 			enabled: AgentsModeWorkspaceService.supportsAgentsMode(insider, local, setting(true), true),
+			productDisabled: AgentsModeWorkspaceService.supportsAgentsMode({ ...insider, disableBuiltInAI: true }, local, setting(true), true),
 			dev: AgentsModeWorkspaceService.supportsAgentsMode({ quality: undefined }, local, setting(true), true),
 			settingOff: AgentsModeWorkspaceService.supportsAgentsMode(insider, local, setting(false), true),
 			settingUnset: AgentsModeWorkspaceService.supportsAgentsMode(insider, local, setting(undefined), true),
@@ -488,7 +489,7 @@ suite('AgentsModeWorkspaceService', () => {
 		const stable = AgentsModeWorkspaceService.supportsAgentsMode({ quality: 'stable' }, local, setting(true), true);
 
 		assert.deepStrictEqual({ supported, stable, stableReads: reads }, {
-			supported: { enabled: true, dev: true, settingOff: false, settingUnset: false, settingTruthy: false, noBackup: false, workspacesFilterOnly: false, remote: false, extensionDevelopment: false, agentsWindow: false },
+			supported: { enabled: true, productDisabled: false, dev: true, settingOff: false, settingUnset: false, settingTruthy: false, noBackup: false, workspacesFilterOnly: false, remote: false, extensionDevelopment: false, agentsWindow: false },
 			stable: false,
 			stableReads: [],
 		});

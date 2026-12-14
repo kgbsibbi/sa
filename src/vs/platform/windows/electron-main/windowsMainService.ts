@@ -53,6 +53,7 @@ import { IThemeMainService } from '../../theme/electron-main/themeMainService.js
 import { IEditorOptions, ITextEditorOptions } from '../../editor/common/editor.js';
 import { IUserDataProfile } from '../../userDataProfile/common/userDataProfile.js';
 import { IPolicyService } from '../../policy/common/policy.js';
+import { StoneAgeDisableBuiltInAIPolicyName } from '../../chat/common/chatSettings.js';
 import { IUserDataProfilesMainService } from '../../userDataProfile/electron-main/userDataProfile.js';
 import { ILoggerMainService } from '../../log/electron-main/loggerService.js';
 import { IAuxiliaryWindowsMainService } from '../../auxiliaryWindow/electron-main/auxiliaryWindows.js';
@@ -319,6 +320,9 @@ export class WindowsMainService extends Disposable implements IWindowsMainServic
 
 	async openAgentsWindow(openConfig: IOpenConfiguration, folderUri?: URI, reveal?: URI | 'new', source?: AgentsWindowOpenSource, folderUriIsDefault = false, draft?: IAgentsWindowDraft, onboardingSessionResource?: URI, revealRemoteAuthority?: string, workspace?: IAgentsWindowWorkspace): Promise<ICodeWindow[]> {
 		this.logService.trace('windowsManager#openAgentsWindow');
+		if (this.policyService.getPolicyValue(StoneAgeDisableBuiltInAIPolicyName) === true) {
+			return openConfig.initialStartup ? this.open(openConfig) : [];
+		}
 
 		const existingWindows = this.getWindows();
 		folderUri = await resolveAgentsWindowFolder(openConfig, folderUri, reveal === 'new' ? undefined : reveal, source, cli => this.doExtractPathsFromCLI(cli));
@@ -552,7 +556,7 @@ export class WindowsMainService extends Disposable implements IWindowsMainServic
 	}
 
 	private handleChatRequest(openConfig: IOpenConfiguration, usedWindows: ICodeWindow[]): void {
-		if (openConfig.context !== OpenContext.CLI || !openConfig.cli.chat || usedWindows.length === 0) {
+		if (this.policyService.getPolicyValue(StoneAgeDisableBuiltInAIPolicyName) === true || openConfig.context !== OpenContext.CLI || !openConfig.cli.chat || usedWindows.length === 0) {
 			return;
 		}
 
@@ -1689,7 +1693,7 @@ export class WindowsMainService extends Disposable implements IWindowsMainServic
 
 			cssModules: this.cssDevelopmentService.isEnabled ? await this.cssDevelopmentService.getCssModules() : undefined,
 
-			isSessionsWindow: isWorkspaceIdentifier(options.workspace) && isEqual(options.workspace.configPath, this.environmentMainService.agentSessionsWorkspace),
+			isSessionsWindow: this.policyService.getPolicyValue(StoneAgeDisableBuiltInAIPolicyName) !== true && isWorkspaceIdentifier(options.workspace) && isEqual(options.workspace.configPath, this.environmentMainService.agentSessionsWorkspace),
 			agentsMode: options.agentsMode || undefined,
 			agentsModeScope: options.agentsModeScope,
 		};

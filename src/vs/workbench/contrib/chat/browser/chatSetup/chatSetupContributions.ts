@@ -22,6 +22,7 @@ import { IActionViewItemService } from '../../../../../platform/actions/browser/
 import { Action2, MenuId, MenuRegistry, registerAction2 } from '../../../../../platform/actions/common/actions.js';
 import { CommandsRegistry, ICommandService } from '../../../../../platform/commands/common/commands.js';
 import { ConfigurationTarget, IConfigurationService } from '../../../../../platform/configuration/common/configuration.js';
+import { isStoneAgeChatDisabled } from '../../../../../platform/chat/common/chatSettings.js';
 import { ContextKeyExpr, IContextKeyService } from '../../../../../platform/contextkey/common/contextkey.js';
 import { IsWebContext } from '../../../../../platform/contextkey/common/contextkeys.js';
 import { IDialogService } from '../../../../../platform/dialogs/common/dialogs.js';
@@ -97,7 +98,7 @@ export class ChatSetupContribution extends Disposable implements IWorkbenchContr
 
 		const context = chatEntitlementService.context?.value;
 		const requests = chatEntitlementService.requests?.value;
-		if (!context || !requests) {
+		if (!context || !requests || isStoneAgeChatDisabled(this.configurationService)) {
 			return; // disabled
 		}
 

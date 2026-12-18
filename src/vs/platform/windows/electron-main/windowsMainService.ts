@@ -33,7 +33,7 @@ import { FileType, IFileService } from '../../files/common/files.js';
 import { IInstantiationService } from '../../instantiation/common/instantiation.js';
 import { ILifecycleMainService } from '../../lifecycle/electron-main/lifecycleMainService.js';
 import { ILogService } from '../../log/common/log.js';
-import product from '../../product/common/product.js';
+import { IProductService } from '../../product/common/productService.js';
 import { IProtocolMainService } from '../../protocol/electron-main/protocol.js';
 import { getRemoteAuthority } from '../../remote/common/remoteHosts.js';
 import { IStateService } from '../../state/node/state.js';
@@ -247,6 +247,7 @@ export class WindowsMainService extends Disposable implements IWindowsMainServic
 		@ILoggerMainService private readonly loggerService: ILoggerMainService,
 		@IStateService stateService: IStateService,
 		@IPolicyService private readonly policyService: IPolicyService,
+		@IProductService private readonly productService: IProductService,
 		@IEnvironmentMainService private readonly environmentMainService: IEnvironmentMainService,
 		@IUserDataProfilesMainService private readonly userDataProfilesMainService: IUserDataProfilesMainService,
 		@ILifecycleMainService private readonly lifecycleMainService: ILifecycleMainService,
@@ -1679,7 +1680,7 @@ export class WindowsMainService extends Disposable implements IWindowsMainServic
 			loggers: this.loggerService.getGlobalLoggers(),
 			logsPath: this.environmentMainService.logsHome.with({ scheme: Schemas.file }).fsPath,
 
-			product,
+			product: this.productService,
 			isInitialStartup: options.initialStartup,
 			perfMarks: getMarks(),
 			os: { release: release(), hostname: hostname(), arch: arch() },

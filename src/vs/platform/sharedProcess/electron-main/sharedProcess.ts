@@ -13,6 +13,7 @@ import { ILogService } from '../../log/common/log.js';
 import { ISharedProcessConfiguration } from '../node/sharedProcess.js';
 import { IUserDataProfilesService } from '../../userDataProfile/common/userDataProfile.js';
 import { IPolicyService } from '../../policy/common/policy.js';
+import { IProductService } from '../../product/common/productService.js';
 import { ILoggerMainService } from '../../log/electron-main/loggerService.js';
 import { UtilityProcess } from '../../utilityProcess/electron-main/utilityProcess.js';
 import { NullTelemetryService } from '../../telemetry/common/telemetryUtils.js';
@@ -40,7 +41,8 @@ export class SharedProcess extends Disposable {
 		@ILifecycleMainService private readonly lifecycleMainService: ILifecycleMainService,
 		@ILogService private readonly logService: ILogService,
 		@ILoggerMainService private readonly loggerMainService: ILoggerMainService,
-		@IPolicyService private readonly policyService: IPolicyService
+		@IPolicyService private readonly policyService: IPolicyService,
+		@IProductService private readonly productService: IProductService,
 	) {
 		super();
 
@@ -186,6 +188,7 @@ export class SharedProcess extends Disposable {
 			sqmId: this.sqmId,
 			devDeviceId: this.devDeviceId,
 			codeCachePath: this.environmentMainService.codeCachePath,
+			stoneAgeBlockedExtensions: this.productService.stoneAgeBlockedExtensions,
 			profiles: {
 				home: this.userDataProfilesService.profilesHome,
 				all: this.userDataProfilesService.profiles,

@@ -32,6 +32,15 @@ suite('AllowedExtensionsService', () => {
 		assert.strictEqual(testObject.isAllowed({ id: 'test.extension', publisherDisplayName: undefined }) === true, true);
 	});
 
+	test('StoneAge blocks a matching extension even when user settings allow it', () => {
+		configurationService.setUserConfiguration(AllowedExtensionsConfigKey, { 'test.extension': true, '*': true });
+		const productService = { ...aProductService(), stoneAgeBlockedExtensions: { 'test.extension': 'Blocked by exam policy' } };
+		const service = disposables.add(new AllowedExtensionsService(productService, configurationService));
+
+		assert.notStrictEqual(service.isAllowed({ id: 'Test.Extension', publisherDisplayName: undefined }), true);
+		assert.strictEqual(service.isAllowed({ id: 'test.other', publisherDisplayName: undefined }), true);
+	});
+
 	test('should not allow specific extension if not in allowed list', () => {
 		configurationService.setUserConfiguration(AllowedExtensionsConfigKey, { 'test.extension': false });
 		const testObject = disposables.add(new AllowedExtensionsService(aProductService(), configurationService));

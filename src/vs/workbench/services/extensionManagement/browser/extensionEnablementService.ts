@@ -9,6 +9,7 @@ import { Disposable, toDisposable } from '../../../../base/common/lifecycle.js';
 import { IExtensionManagementService, IExtensionIdentifier, IGlobalExtensionEnablementService, ENABLED_EXTENSIONS_STORAGE_PATH, DISABLED_EXTENSIONS_STORAGE_PATH, InstallOperation, IAllowedExtensionsService, MaliciousExtensionInfo } from '../../../../platform/extensionManagement/common/extensionManagement.js';
 import { IWorkbenchExtensionEnablementService, EnablementState, IExtensionManagementServerService, IWorkbenchExtensionManagementService, IExtensionManagementServer, ExtensionInstallLocation } from '../common/extensionManagement.js';
 import { areSameExtensions, BetterMergeId, getExtensionDependencies, isMalicious } from '../../../../platform/extensionManagement/common/extensionManagementUtil.js';
+import { getStoneAgeExtensionBlockReason } from '../../../../platform/extensionManagement/common/stoneAgeExtensionPolicy.js';
 import { IWorkspaceContextService, WorkbenchState } from '../../../../platform/workspace/common/workspace.js';
 import { IStorageService, StorageScope, StorageTarget } from '../../../../platform/storage/common/storage.js';
 import { IWorkbenchEnvironmentService } from '../../environment/common/environmentService.js';
@@ -528,8 +529,7 @@ export class ExtensionEnablementService extends Disposable implements IWorkbench
 	}
 
 	private _isDisabledByProduct(extension: IExtension): boolean {
-		const id = extension.identifier.id.toLowerCase();
-		return this.productService.disableBuiltInAI === true && (id === this._chatExtensionId || id === this._completionsExtensionId);
+		return getStoneAgeExtensionBlockReason(this.productService, extension.identifier.id) !== undefined;
 	}
 
 	private _isDisabledInEnv(extension: IExtension): boolean {

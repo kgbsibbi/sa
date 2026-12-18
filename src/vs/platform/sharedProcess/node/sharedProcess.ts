@@ -19,6 +19,8 @@ export interface ISharedProcessConfiguration {
 
 	readonly codeCachePath: string | undefined;
 
+	readonly stoneAgeBlockedExtensions?: Readonly<Record<string, string>>;
+
 	readonly args: NativeParsedArgs;
 
 	readonly logLevel: LogLevel;

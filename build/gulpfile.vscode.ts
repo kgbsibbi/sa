@@ -304,6 +304,7 @@ function packageTask(platform: string, arch: string, sourceFolderName: string, d
 		const mergeStreams = [
 			packageJsonStream,
 			productJsonStream,
+			gulp.src('docs/policy/v1/extensions.json', { base: '.' }),
 			license,
 			api,
 			telemetry,

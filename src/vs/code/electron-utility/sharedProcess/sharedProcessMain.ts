@@ -228,7 +228,7 @@ class SharedProcessMain extends Disposable implements IClientConnectionFilter {
 		const services = new ServiceCollection();
 
 		// Product
-		const productService = { _serviceBrand: undefined, ...product };
+		const productService = { _serviceBrand: undefined, ...product, stoneAgeBlockedExtensions: this.configuration.stoneAgeBlockedExtensions };
 		services.set(IProductService, productService);
 
 		// Main Process

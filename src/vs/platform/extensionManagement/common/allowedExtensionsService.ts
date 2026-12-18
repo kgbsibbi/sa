@@ -10,8 +10,9 @@ import { ExtensionType, IExtension, TargetPlatform } from '../../extensions/comm
 import { IProductService } from '../../product/common/productService.js';
 import { createCommandUri, IMarkdownString, MarkdownString } from '../../../base/common/htmlContent.js';
 import { IConfigurationService } from '../../configuration/common/configuration.js';
-import { isBoolean, isObject, isUndefined } from '../../../base/common/types.js';
+import { hasKey, isBoolean, isObject, isUndefined } from '../../../base/common/types.js';
 import { Emitter } from '../../../base/common/event.js';
+import { getStoneAgeExtensionBlockReason } from './stoneAgeExtensionPolicy.js';
 
 function isGalleryExtension(extension: unknown): extension is IGalleryExtension {
 	return (extension as IGalleryExtension).type === 'gallery';
@@ -38,7 +39,7 @@ export class AllowedExtensionsService extends Disposable implements IAllowedExte
 	readonly onDidChangeAllowedExtensionsConfigValue = this._onDidChangeAllowedExtensions.event;
 
 	constructor(
-		@IProductService productService: IProductService,
+		@IProductService private readonly productService: IProductService,
 		@IConfigurationService protected readonly configurationService: IConfigurationService
 	) {
 		super();
@@ -65,6 +66,10 @@ export class AllowedExtensionsService extends Disposable implements IAllowedExte
 	}
 
 	isAllowed(extension: IGalleryExtension | IExtension | { id: string; publisherDisplayName: string | undefined; version?: string; prerelease?: boolean; targetPlatform?: TargetPlatform }): true | IMarkdownString {
+		const blockReason = getStoneAgeExtensionBlockReason(this.productService, hasKey(extension, { identifier: true }) ? extension.identifier.id : extension.id);
+		if (blockReason !== undefined) {
+			return new MarkdownString().appendText(blockReason);
+		}
 		if (!this._allowedExtensionsConfigValue) {
 			return true;
 		}

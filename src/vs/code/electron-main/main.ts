@@ -67,6 +67,7 @@ import { NativePolicyService } from '../../platform/policy/node/nativePolicyServ
 import { FilePolicyService } from '../../platform/policy/common/filePolicyService.js';
 import { MultiplexPolicyService } from '../../platform/policy/common/multiplexPolicyService.js';
 import { StoneAgeChatPolicyService } from '../../platform/chat/common/stoneAgeChatPolicyService.js';
+import { loadStoneAgeExtensionPolicy } from '../../platform/extensionManagement/node/stoneAgeExtensionPolicy.js';
 import { GITHUB_COPILOT_MACOS_BUNDLE_ID, GITHUB_COPILOT_WIN32_POLICY_NAME, GITHUB_COPILOT_WIN32_REGISTRY_PATH, INativeManagedSettingsService, IFileManagedSettingsService, MANAGED_SETTINGS_FILE_NAME, MANAGED_SETTINGS_LINUX_FILE_PATH, MANAGED_SETTINGS_MACOS_FILE_PATH, MANAGED_SETTINGS_WINDOWS_DIR, NullNativeManagedSettingsService, NullFileManagedSettingsService } from '../../platform/policy/common/copilotManagedSettings.js';
 import { FileManagedSettingsService } from '../../platform/policy/common/fileManagedSettingsService.js';
 import { NativeManagedSettingsService } from '../../platform/policy/node/nativeManagedSettingsService.js';
@@ -133,6 +134,7 @@ class CodeMain {
 				const lifecycleMainService = accessor.get(ILifecycleMainService);
 				const fileService = accessor.get(IFileService);
 				const loggerService = accessor.get(ILoggerService);
+				const requestService = productService.stoneAgeExtensionPolicyUrl ? accessor.get(IRequestService) : undefined;
 
 				// Create the main IPC server by trying to be the server
 				// If this throws an error it means we are not the first
@@ -154,6 +156,11 @@ class CodeMain {
 					configurationService.dispose();
 					evt.join('instanceLockfile', promises.unlink(environmentMainService.mainLockfile).catch(() => { /* ignored */ }));
 				});
+
+				if (productService.stoneAgeExtensionPolicyUrl && requestService) {
+					const stoneAgeBlockedExtensions = await loadStoneAgeExtensionPolicy(environmentMainService.appRoot, productService.stoneAgeExtensionPolicyUrl, environmentMainService.isBuilt, fileService, requestService, logService);
+					Object.assign(productService, { stoneAgeBlockedExtensions });
+				}
 
 				return instantiationService.createInstance(CodeApplication, mainProcessNodeIpcServer, instanceEnvironment).startup();
 			});

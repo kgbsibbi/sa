@@ -1,6 +1,7 @@
 {
 	"nameShort": "StoneAge",
 	"nameLong": "StoneAge",
+	"stoneAgeExtensionPolicyUrl": "https://stoneage-policy.example.invalid/v1/extensions.json",
 	"disableBuiltInAI": true,
 	"applicationName": "code-oss",
 	"dataFolderName": ".vscode-oss",

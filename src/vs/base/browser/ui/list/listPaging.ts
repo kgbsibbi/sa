@@ -5,6 +5,7 @@
 
 import { range } from '../../../common/arrays.js';
 import { CancellationTokenSource } from '../../../common/cancellation.js';
+import { onUnexpectedError } from '../../../common/errors.js';
 import { Event } from '../../../common/event.js';
 import { Disposable, DisposableStore, IDisposable } from '../../../common/lifecycle.js';
 import { IPagedModel } from '../../../common/paging.js';
@@ -55,7 +56,15 @@ class PagedRenderer<TElement, TTemplateData> implements IListRenderer<number, IT
 		data.disposable = { dispose: () => cts.cancel() };
 
 		this.renderer.renderPlaceholder(index, data.data);
-		promise.then(entry => this.renderer.renderElement(entry, index, data.data!, details));
+		promise.then(entry => {
+			if (!cts.token.isCancellationRequested && data.data) {
+				this.renderer.renderElement(entry, index, data.data, details);
+			}
+		}).catch(error => {
+			if (!cts.token.isCancellationRequested && index < model.length) {
+				onUnexpectedError(error);
+			}
+		});
 	}
 
 	disposeTemplate(data: ITemplateData<TTemplateData>): void {
@@ -206,7 +215,14 @@ export class PagedList<T> implements IDisposable {
 		this.modelDisposables.clear();
 		this._model = model;
 		this.list.splice(0, this.list.length, range(model.length));
-		this.modelDisposables.add(model.onDidIncrementLength(newLength => this.list.splice(this.list.length, 0, range(this.list.length, newLength))));
+		this.modelDisposables.add(model.onDidIncrementLength(newLength => {
+			const oldLength = this.list.length;
+			if (newLength < oldLength) {
+				this.list.splice(newLength, oldLength - newLength);
+			} else {
+				this.list.splice(oldLength, 0, range(oldLength, newLength));
+			}
+		}));
 	}
 
 	get length(): number {

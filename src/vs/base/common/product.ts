@@ -125,6 +125,8 @@ export interface IProductConfiguration {
 	readonly nameShort: string;
 	readonly nameLong: string;
 	readonly disableBuiltInAI?: boolean;
+	readonly stoneAgeExtensionPolicyUrl?: string;
+	readonly stoneAgeBlockedExtensions?: Readonly<Record<string, string>>;
 
 	readonly win32AppUserModelId?: string;
 	readonly win32MutexName?: string;

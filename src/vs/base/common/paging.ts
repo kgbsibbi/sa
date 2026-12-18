@@ -390,3 +390,25 @@ export function mapPager<T, R>(pager: IPager<T>, fn: (t: T) => R): IPager<R> {
 		getPage: (pageIndex, token) => pager.getPage(pageIndex, token).then(r => r.map(fn))
 	};
 }
+
+export async function filterPager<T>(pager: IPager<T>, filter: (item: T) => boolean, token: CancellationToken, prefix: T[] = []): Promise<IIterativePager<T>> {
+	const pageCount = pager.pageSize > 0 ? Math.ceil(pager.total / pager.pageSize) : 0;
+	let nextPage = 1;
+	const getNextPage = async (token: CancellationToken): Promise<IIterativePage<T>> => {
+		while (nextPage < pageCount) {
+			if (token.isCancellationRequested) {
+				throw new CancellationError();
+			}
+			const page = await pager.getPage(nextPage, token);
+			nextPage++;
+			const items = page.filter(filter);
+			if (items.length) {
+				return { items, hasMore: nextPage < pageCount };
+			}
+		}
+		return { items: [], hasMore: false };
+	};
+	const items = [...prefix, ...pager.firstPage.filter(filter)];
+	const firstPage = items.length ? { items, hasMore: nextPage < pageCount } : await getNextPage(token);
+	return { firstPage, getNextPage };
+}

@@ -7,11 +7,12 @@ import { localize } from '../../../../nls.js';
 import { Disposable, DisposableStore, toDisposable } from '../../../../base/common/lifecycle.js';
 import { Event, Emitter } from '../../../../base/common/event.js';
 import { isCancellationError, getErrorMessage, CancellationError } from '../../../../base/common/errors.js';
-import { PagedModel, IPagedModel, DelayedPagedModel, IPager } from '../../../../base/common/paging.js';
+import { PagedModel, IPagedModel, DelayedPagedModel, IPager, IterativePagedModel, filterPager } from '../../../../base/common/paging.js';
 import { SortOrder, IQueryOptions as IGalleryQueryOptions, SortBy as GallerySortBy, InstallExtensionInfo, ExtensionGalleryErrorCode, ExtensionGalleryError } from '../../../../platform/extensionManagement/common/extensionManagement.js';
 import { IExtensionManagementServer, IExtensionManagementServerService, EnablementState, IWorkbenchExtensionManagementService, IWorkbenchExtensionEnablementService } from '../../../services/extensionManagement/common/extensionManagement.js';
 import { IExtensionRecommendationsService } from '../../../services/extensionRecommendations/common/extensionRecommendations.js';
 import { areSameExtensions, getExtensionDependencies } from '../../../../platform/extensionManagement/common/extensionManagementUtil.js';
+import { getStoneAgeExtensionBlockReason } from '../../../../platform/extensionManagement/common/stoneAgeExtensionPolicy.js';
 import { IKeybindingService } from '../../../../platform/keybinding/common/keybinding.js';
 import { IContextMenuService } from '../../../../platform/contextview/browser/contextView.js';
 import { append, $ } from '../../../../base/browser/dom.js';
@@ -299,7 +300,9 @@ export class ExtensionsListView extends AbstractExtensionsListView<IExtension> {
 			ids.push(name);
 		}
 		if (ids.length) {
-			const model = await this.queryByIds(ids, options, token);
+			const visibleIds = ExtensionsListView.isInstalledExtensionsQuery(query.value) || ExtensionsListView.isSearchInstalledExtensionsQuery(query.value)
+				? ids : ids.filter(id => getStoneAgeExtensionBlockReason(this.productService, id) === undefined);
+			const model = visibleIds.length ? await this.queryByIds(visibleIds, options, token) : new PagedModel<IExtension>([]);
 			return { model, disposables: new DisposableStore() };
 		}
 
@@ -754,14 +757,14 @@ export class ExtensionsListView extends AbstractExtensionsListView<IExtension> {
 		if (!text) {
 			options.source = 'viewlet';
 			const pager = await this.extensionsWorkbenchService.queryGallery(options, token);
-			return { model: new PagedModel(pager), disposables: new DisposableStore() };
+			return this.createGalleryQueryResult(pager, [], token);
 		}
 
 		if (/\bext:([^\s]+)\b/g.test(text)) {
 			options.text = text;
 			options.source = 'file-extension-tags';
 			const pager = await this.extensionsWorkbenchService.queryGallery(options, token);
-			return { model: new PagedModel(pager), disposables: new DisposableStore() };
+			return this.createGalleryQueryResult(pager, [], token);
 		}
 
 		options.text = text.substring(0, 350);
@@ -769,7 +772,7 @@ export class ExtensionsListView extends AbstractExtensionsListView<IExtension> {
 
 		if (hasUserDefinedSortOrder || /\b(category|tag):([^\s]+)\b/gi.test(text) || /\bfeatured(\s+|\b|$)/gi.test(text)) {
 			const pager = await this.extensionsWorkbenchService.queryGallery(options, token);
-			return { model: new PagedModel(pager), disposables: new DisposableStore() };
+			return this.createGalleryQueryResult(pager, [], token);
 		}
 
 		try {
@@ -778,8 +781,7 @@ export class ExtensionsListView extends AbstractExtensionsListView<IExtension> {
 				this.getPreferredExtensions(options.text.toLowerCase(), token).catch(() => [])
 			]);
 
-			const model = preferredExtensions.length ? new PreferredExtensionsPagedModel(preferredExtensions, pager) : new PagedModel(pager);
-			return { model, disposables: new DisposableStore() };
+			return await this.createGalleryQueryResult(pager, preferredExtensions, token);
 		} catch (error) {
 			if (isCancellationError(error)) {
 				throw error;
@@ -790,7 +792,7 @@ export class ExtensionsListView extends AbstractExtensionsListView<IExtension> {
 			}
 
 			const searchText = options.text.toLowerCase();
-			const localExtensions = this.extensionsWorkbenchService.local.filter(e => !e.isBuiltin && (e.name.toLowerCase().indexOf(searchText) > -1 || e.displayName.toLowerCase().indexOf(searchText) > -1 || e.description.toLowerCase().indexOf(searchText) > -1));
+			const localExtensions = this.extensionsWorkbenchService.local.filter(e => this.isVisibleInMarketplace(e) && !e.isBuiltin && (e.name.toLowerCase().indexOf(searchText) > -1 || e.displayName.toLowerCase().indexOf(searchText) > -1 || e.description.toLowerCase().indexOf(searchText) > -1));
 			if (localExtensions.length) {
 				const message = this.getMessage(error);
 				return { model: new PagedModel(localExtensions), disposables: new DisposableStore(), message: { text: localize('showing local extensions only', "{0} Showing local extensions.", message.text), severity: message.severity } };
@@ -798,6 +800,27 @@ export class ExtensionsListView extends AbstractExtensionsListView<IExtension> {
 
 			throw error;
 		}
+	}
+
+	private isVisibleInMarketplace(extension: IExtension): boolean {
+		return getStoneAgeExtensionBlockReason(this.productService, extension.identifier.id) === undefined;
+	}
+
+	private async createGalleryQueryResult(pager: IPager<IExtension>, preferred: IExtension[], token: CancellationToken): Promise<IQueryResult> {
+		const disposables = new DisposableStore();
+		if (this.productService.stoneAgeBlockedExtensions || this.productService.disableBuiltInAI) {
+			const visiblePreferred = preferred.filter(extension => this.isVisibleInMarketplace(extension));
+			const preferredIds = new Set(visiblePreferred.filter(extension => extension.identifier.uuid).map(extension => extension.identifier.uuid));
+			const filtered = await filterPager(pager, extension => this.isVisibleInMarketplace(extension) && !preferredIds.has(extension.identifier.uuid), token, visiblePreferred);
+			const model = disposables.add(new IterativePagedModel(filtered));
+			disposables.add(model.onDidIncrementLength(() => {
+				this.badge?.setCount(this.count());
+			}));
+			return { model, disposables };
+		}
+
+		const model = preferred.length ? new PreferredExtensionsPagedModel(preferred, pager) : new PagedModel(pager);
+		return { model, disposables };
 	}
 
 	private async getPreferredExtensions(searchText: string, token: CancellationToken): Promise<IExtension[]> {
@@ -963,7 +986,7 @@ export class ExtensionsListView extends AbstractExtensionsListView<IExtension> {
 				}
 			}
 		}
-		return result;
+		return result.filter(extension => this.isVisibleInMarketplace(extension));
 	}
 
 	protected async getWorkspaceRecommendations(): Promise<Array<string | URI>> {

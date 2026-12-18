@@ -6,7 +6,25 @@
 import assert from 'assert';
 import { CancellationToken, CancellationTokenSource } from '../../common/cancellation.js';
 import { ensureNoDisposablesAreLeakedInTestSuite } from './utils.js';
-import { IterativePagedModel, IIterativePager, IIterativePage } from '../../common/paging.js';
+import { IterativePagedModel, IIterativePager, IIterativePage, filterPager } from '../../common/paging.js';
+
+suite('filterPager', () => {
+	ensureNoDisposablesAreLeakedInTestSuite();
+
+	test('skips pages with no visible results and exhausts filtered trailing pages', async () => {
+		const pages = [[2], [1], [4], [3], [6]];
+		const pager = await filterPager({
+			firstPage: pages[0],
+			total: pages.length,
+			pageSize: 1,
+			getPage: async index => pages[index],
+		}, item => item % 2 === 1, CancellationToken.None);
+
+		assert.deepStrictEqual(pager.firstPage, { items: [1], hasMore: true });
+		assert.deepStrictEqual(await pager.getNextPage(CancellationToken.None), { items: [3], hasMore: true });
+		assert.deepStrictEqual(await pager.getNextPage(CancellationToken.None), { items: [], hasMore: false });
+	});
+});
 
 function createTestPager(pageSize: number, maxPages: number): IIterativePager<number> {
 	let currentPage = 0;

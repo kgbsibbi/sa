@@ -371,20 +371,27 @@ async function exportPolicy(state, baseline) {
 	console.error(`Review: ${generatedAuditPath}`);
 }
 
+export async function prepareCollection(path, refresh) {
+	const saved = await readCheckpoint(path);
+	if (refresh && saved?.complete) {
+		// Retain the last completed catalog when starting a new collection cycle.
+		await rename(path, `${path}.previous`);
+		return undefined;
+	}
+	return saved;
+}
+
 async function main() {
 	const args = process.argv.slice(2);
 	const mode = args[0];
 	if (args.length > 1 || (mode && !['--collect', '--audit', '--update', '--generate'].includes(mode))) {
 		throw new Error('Usage: node scripts/audit-extension-marketplace.mjs [--collect | --audit | --update | --generate]');
 	}
-	let saved = await readCheckpoint(defaultCheckpoint);
+	const saved = await prepareCollection(defaultCheckpoint, mode === '--update');
 	if ((mode === '--audit' || mode === '--generate') && !saved?.complete) {
 		throw new Error('Catalog collection is incomplete. Run with --collect to resume first.');
 	}
-	if (mode === '--update' && saved?.complete) {
-		// Retain the last completed catalog when starting a new collection cycle.
-		await rename(defaultCheckpoint, `${defaultCheckpoint}.previous`);
-		saved = undefined;
+	if (mode === '--update' && !saved) {
 		console.error('Starting a new Open VSX catalog collection at offset 0');
 	}
 	if (mode !== '--audit' && mode !== '--generate') {

@@ -1,0 +1,3132 @@
+{
+	"schemaVersion": 1,
+	"policyVersion": "2026.12.22",
+	"updatedAt": "2026-12-18T10:00:53.063Z",
+	"extensions": [
+		{
+			"id": "001router.001router-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "0xsaju.claude-standby-cockpit",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "10nates.ollama-autocoder",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "aamiramin.claudeforever",
+			"action": "disable",
+			"reason": "AI 모델과 직접 대화 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "abacusai.abacusai-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "abacusitbangladesh.abacus-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "abcdedu.abcd-vscode-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "abhishek-chougule.xeno-kode",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ablipan.ai-master",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "abuzark15.debugflow",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ads-gaia.ads-gaia",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "aesthenixai.aesthenixai",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "agent-system.agent-system",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "agentforagents.aga",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "agenticmarket.andromity-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "agnesai.sapiensai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "agsoft.claude-history-viewer",
+			"action": "disable",
+			"reason": "Claude Code, Codex, OpenCode 등 기존 AI 대화를 편집기나 터미널에서 재개"
+		},
+		{
+			"id": "ahsanrazasheikh.ai-code-reviewer-buddy",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ai-code-review.codereview-ai",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ai-dashboad.flutter-skill",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ai-titan.ai-titan-deepseek-agent",
+			"action": "disable",
+			"reason": "DeepSeek Coder 모델 기반 코드 생성 및 디버깅 지원"
+		},
+		{
+			"id": "ai-validator.villa-code",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "aiwingman-vscode-extension.aiwingman",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "aizenvolt.damocles",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ajmc90.claude-branch-reviewer",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "akashchauhan1001.ayu-tokpress",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "alekseialeinikov.phew",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "alibaba-cloud.tongyi-lingma",
+			"action": "disable",
+			"reason": "Qoder CN(구 TONGYI Lingma)의 AI 코드 완성 및 생성"
+		},
+		{
+			"id": "almightygpt.almightygpt-vscode",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "alokkkchaudharyyy.agent-bridge",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "alpaquitay-ai.alpaquitay-ai",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "amazonwebservices.amazon-q-vscode",
+			"action": "disable",
+			"reason": "Amazon Q Developer의 AI 코드 제안 및 여러 파일 수정"
+		},
+		{
+			"id": "aminer.codegeex",
+			"action": "disable",
+			"reason": "CodeGeeX의 AI 코드 완성·생성·설명"
+		},
+		{
+			"id": "analytics-in-motion.wake-word",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "anandshah.codepartner-ai",
+			"action": "disable",
+			"reason": "AI 코드 수정·설명·테스트 생성과 변경 사항 적용"
+		},
+		{
+			"id": "anandtyagi.claude-code-editor",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "andreafrederica.anh-cline",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "anindra.omnipilot",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "anthropic.claude-code",
+			"action": "disable",
+			"reason": "Claude Code의 에이전트 기반 코드 작성 및 파일 수정"
+		},
+		{
+			"id": "anyt.anyt-notebook",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "aone.aone-copilot",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "apexdev.apexdev-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "applivity.plato",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "archsetu.archsetu",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "argalla.taskkeeper",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "arielpollack.gitsmart",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "arulb2w.ollama-code-agent",
+			"action": "disable",
+			"reason": "Ollama Code Agent의 로컬 모델 기반 코딩 지원"
+		},
+		{
+			"id": "ashbird.ashbird-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ashutoshshrimal.scaler-companion",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "askme.askme-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "aster-dev.aster-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "astracode.astracode-ai",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ataulhaleem.continued",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "atensor.atensor-ai",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "athakur3.llm-pr-assistant",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "atlarix.atlarix",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "augment.vscode-augment",
+			"action": "disable",
+			"reason": "Augment Code의 AI 코드 보완 및 에이전트 기반 편집"
+		},
+		{
+			"id": "autopilot-labs.autopilot-cursor",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "autx.autx-ai-bug-fixer",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "autx.autx-ai-cloud-managed",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "autx.autx-business-ai-core",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "axenex.khaosai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "axsion.lunos",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ayyaz3d.one-language",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "baiducomate.comate",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "baliyan-abhinav.voice-prompt-ai",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "bangunweb.bangunweb-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "benbasha.claude-autopilot",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "benyamin-persia.codecraft",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "benyamin-persia.codecraft-cursor-extension",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "benyamin-persia.uicaliber",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "bestide.best-ide-agent",
+			"action": "disable",
+			"reason": "로컬 또는 원격 모델 기반 인라인 코드 완성과 에이전트의 파일 편집"
+		},
+		{
+			"id": "bezotcorp.bezotcorp-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "bharadwajmadduri.silent-spec",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "bhu.grok-build-vscode",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "bilalbentoumi.pi-vsc",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "bismarkvargas.bkcode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "bito.bito",
+			"action": "disable",
+			"reason": "Bito의 AI 코드 리뷰 및 코드 수정 제안"
+		},
+		{
+			"id": "bkaluza.claude-session-panel",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "blackboxapp.blackbox",
+			"action": "disable",
+			"reason": "BLACKBOX AI의 코드 생성 및 코딩 채팅"
+		},
+		{
+			"id": "blackboxapp.blackboxagent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "blocweave.blocweave",
+			"action": "disable",
+			"reason": "AI 코딩 채팅과 인라인 코드 자동완성"
+		},
+		{
+			"id": "bmpenuelas.opencode-web-sidebar",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "boophy.claude-coder-chinese",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "botbridge.botbridge-cc-helper",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "brianlab.open-database-client",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "brigxelsolutions.emuluxe-vscode",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "builder.builder",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "bynara-id.bynara-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "bytarchai.g-coder",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "c8bic.orcadev",
+			"action": "disable",
+			"reason": "AI 에이전트의 작업공간 파일 수정과 명령 실행"
+		},
+		{
+			"id": "camilooscargbaptista.architect-intelligence",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "caretai.caret",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "caretive.caret",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "carlosjunior1992.claude-todos",
+			"action": "disable",
+			"reason": "Claude Todos에서 Claude Code 에이전트의 작업 도구 활성화"
+		},
+		{
+			"id": "casamanagementsolutions.bwat-dev",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "catalystairesearch.hokmah",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "cathouse.cathouse",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "chadcode.chadcode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "chakyiuli.local-autocomplete",
+			"action": "disable",
+			"reason": "로컬 모델을 이용한 인라인 코드 자동완성"
+		},
+		{
+			"id": "chandorkartechnologies.vikasit-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "chinidev.want-to-learn",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "chris-hayes.chatgpt-reborn",
+			"action": "disable",
+			"reason": "VSCode Reborn AI의 AI 코딩 채팅 및 코드 작성 지원"
+		},
+		{
+			"id": "ciro-maciel.ciro-maciel-database",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ciro-maciel.ciro-maciel-sqlite-editor",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "codaro.codaro-builder",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "code-y.code-y",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "codeantai.codeantai",
+			"action": "disable",
+			"reason": "AI 코드 리뷰와 변경 사항을 비교하는 수정 제안"
+		},
+		{
+			"id": "codeatlaslive.codeatlas-live",
+			"action": "disable",
+			"reason": "OpenRouter 등 모델을 이용한 AI 코드 리뷰"
+		},
+		{
+			"id": "codebuddyai.codebuddy-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "codedraft.type-ahead",
+			"action": "disable",
+			"reason": "Ollama 등 모델을 이용한 인라인 코드 자동완성"
+		},
+		{
+			"id": "codeium.codeium",
+			"action": "disable",
+			"reason": "Windsurf Plugin(구 Codeium)의 AI 인라인 완성 및 코딩 채팅"
+		},
+		{
+			"id": "codejoy.codejoy-vscode-extension",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "codemago.codemago",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "codemate.codemate-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "codemind.xingyun-codemind",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "codeneter.codeneter",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "codepulse-oss.codepulse-companion",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "coderabbit.coderabbit-vscode",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "coderefineai.coderefine-ai",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "coderoom.selfcoder",
+			"action": "disable",
+			"reason": "Ollama·LM Studio 기반 로컬 AI 코딩 에이전트"
+		},
+		{
+			"id": "codesetu.codesetu",
+			"action": "disable",
+			"reason": "코딩 채팅과 AI 인라인 코드 자동완성"
+		},
+		{
+			"id": "codeweir.codeweir",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "codexa.codexa-vscode",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "codika.codika-vscode-extension",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "codium.codium",
+			"action": "disable",
+			"reason": "Qodo의 AI 코드 리뷰·수정 제안·테스트 생성"
+		},
+		{
+			"id": "codly.codly",
+			"action": "disable",
+			"reason": "AI 코드 제안 및 수정 내용 비교·적용"
+		},
+		{
+			"id": "codor.codor-extension",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "continue.continue",
+			"action": "disable",
+			"reason": "Continue의 로컬·원격 모델 기반 인라인 완성 및 AI 편집"
+		},
+		{
+			"id": "coolbirdv.agent-tandem",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "copilot-arena.copilot-arena",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "coreylyu.claude-codex-session-manager",
+			"action": "disable",
+			"reason": "Claude Code 및 Codex CLI 세션을 편집기 터미널에서 재개"
+		},
+		{
+			"id": "coreylyu.claude-session-manager",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "corrdex.corrdex",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "cortex-labs.cortex-agent",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "cosmosjeon.nexus-acp",
+			"action": "disable",
+			"reason": "편집기에서 Claude Code·OpenCode 등 ACP 호환 코딩 에이전트 이용"
+		},
+		{
+			"id": "creatorium.remoot-bridge",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "cubyts.cubyts-codeanalysis",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "cursor-claude-bridge.cursor-claude-code-bridge",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "custom-ai.new-vscode-ai-plug-prj",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "danieleciattaglia.chattrail",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "danielsanmedium.dscodegpt",
+			"action": "disable",
+			"reason": "CodeGPT의 AI 코드 완성 및 코딩 에이전트"
+		},
+		{
+			"id": "danisss9.angular-cli-plus",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "danisss9.askii",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "danisss9.node-cli-plus",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "darkflows.codersinflow",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "darrenjmcleod.mwnn-kanban",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "dataguyofprocol.agent-quickpick",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "davidnussio.vscode-jq-playground",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "dbcode.dbcode",
+			"action": "disable",
+			"reason": "DBCode의 자연어 SQL 생성과 AI 인라인 SQL 자동완성"
+		},
+		{
+			"id": "ddcode-gui.deepseek-chat-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "debugai.debugai",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "deeptask.deeptask",
+			"action": "disable",
+			"reason": "AI 에이전트 코딩·채팅·코드 자동완성"
+		},
+		{
+			"id": "deepx.deepv-code-vscode-ui-plugin",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "deevpfa.achat",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "delos-so.delos-cosmos",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "denysdavydov.hoverdeck-deepseek-qwen-kimi",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "denysdavydov.hoverdeck-for-gemini",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "denysdavydov.hoverdeck-local-llm",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "dev-azhar.agentexecos",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "devcaster.devcaster",
+			"action": "disable",
+			"reason": "AI 에이전트 채팅과 코드 패치 적용"
+		},
+		{
+			"id": "devcoreai-coding-agent.devcoreai-coding-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트가 파일을 편집하고 명령 실행"
+		},
+		{
+			"id": "developeraman.vecto-coder",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "devpro-tools.web-agent-bridge",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "devsense.intelli-php-vscode",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "devupai.devup-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "dheerajsharma.agent-nuvira-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "diffline.diffline",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "diogendev.ai-assistant-deepseek",
+			"action": "disable",
+			"reason": "Deepseek AI Assistant의 코드 설명 및 수정 제안"
+		},
+		{
+			"id": "ditfa.ditfa-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "dlne.dlne-code-assistant",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "dlsxj101.peridot-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "doorsofperception.claude-code-history",
+			"action": "disable",
+			"reason": "Claude Code 대화를 편집기 터미널에서 재개"
+		},
+		{
+			"id": "droidvisx.droidvisx",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "duanapi-aicodeagent.duanapi",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "duclvz.acp-pro",
+			"action": "disable",
+			"reason": "편집기에서 Claude Code·Codex 등 ACP 호환 코딩 에이전트 이용"
+		},
+		{
+			"id": "early-ai.earlyai",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ebs-fpt-software.devsage-btp",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "elai-code-publisher.elai-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "emberstone.tasker-ai",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "emperorandfool.tommys-hermes-acp",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "eranpeleg1.codepilot-vscode-nexxen",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "es6kr.claude-sessions",
+			"action": "disable",
+			"reason": "Claude Code 세션을 터미널 또는 편집기에서 실행·재개"
+		},
+		{
+			"id": "es6kr.claude-sessions-vscode",
+			"action": "disable",
+			"reason": "Claude Code 세션을 터미널 또는 편집기에서 실행·재개"
+		},
+		{
+			"id": "escape-ai.escape-ai-code-assistant",
+			"action": "disable",
+			"reason": "AI 인라인 코드 완성·리뷰·파일 편집"
+		},
+		{
+			"id": "estaxnet.inferpal-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "evolvecode-ai.evolve-ai",
+			"action": "disable",
+			"reason": "자연어 설명으로 AI 코드 생성"
+		},
+		{
+			"id": "experlab.100doo",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "f41132a7-7610-6307-a8ac-c7bb17be3e80.nvidia-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "facade.facadecode",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "factory.factory-vscode-extension",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "fahmed.claude-lens-viewer",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "fallemand.claude-multirepo-sessions",
+			"action": "disable",
+			"reason": "Claude Code의 다른 저장소 세션 검색 및 재개"
+		},
+		{
+			"id": "fangkyi03.git-hooks-ai-reviewer",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "fawzimudawwar.claude-code-session-manager",
+			"action": "disable",
+			"reason": "Claude Code 터미널 세션 복원 및 병렬 실행 지원"
+		},
+		{
+			"id": "fedaykindev.openchamber",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "feiskyer.chatgpt-copilot",
+			"action": "disable",
+			"reason": "여러 모델을 통한 AI 코딩 채팅 및 단위 테스트 생성"
+		},
+		{
+			"id": "fetchai.fetchcoder-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "finmeta.codex-assistant",
+			"action": "disable",
+			"reason": "편집기 터미널에서 Codex 실행"
+		},
+		{
+			"id": "fittentech.fitten-code",
+			"action": "disable",
+			"reason": "Fitten Code의 AI 코드 완성 및 프로젝트 기반 코딩 지원"
+		},
+		{
+			"id": "flow.flow-code",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "focomai.focom",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "forkn.forkn",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "formulahendry.acp-client",
+			"action": "disable",
+			"reason": "편집기에서 Copilot·Claude Code·Codex·Gemini CLI 등 코딩 에이전트 연결"
+		},
+		{
+			"id": "fosteev.agentura",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "foxweimin.vscode-acp-client",
+			"action": "disable",
+			"reason": "OpenCode와 Claude 등 외부 AI 코딩 CLI를 편집기에 연결"
+		},
+		{
+			"id": "fozailahmed.helix-ai",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "fptaifactory.token-factory",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "fridaplatform.frida-extension",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "fridaplatform.fridagpt",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "frontment.9router-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "fuseraft.fuseraft",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "gautammanak2.fetch-coder",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "genieai.chatgpt-vscode",
+			"action": "disable",
+			"reason": "Genie AI의 코드 생성·설명·오류 수정 제안"
+		},
+		{
+			"id": "georgedev.codeflow-vscode",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "getphoton.photon-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "getsigit.sigit-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "gisoo.gisoo-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "github.copilot",
+			"action": "disable",
+			"reason": "GitHub Copilot의 AI 인라인 코드 제안"
+		},
+		{
+			"id": "github.copilot-chat",
+			"action": "disable",
+			"reason": "GitHub Copilot Chat의 AI 코딩 채팅 및 에이전트 편집"
+		},
+		{
+			"id": "gnassro.phi-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "google.gemini-cli-vscode-ide-companion",
+			"action": "disable",
+			"reason": "Gemini CLI를 편집기에 연결해 파일 변경을 검토하고 적용"
+		},
+		{
+			"id": "google.geminicodeassist",
+			"action": "disable",
+			"reason": "Gemini Code Assist의 AI 코드 완성 및 코딩 채팅"
+		},
+		{
+			"id": "grapetools.grape-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "graspbyalex.grasp-code",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "groupdev-web.lowcode-foss-coding-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "gv.gv",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "hafiz408.nexus-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "hakalabchile.haka-ai-studio",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "hakato99.sovereign-aether-copilot",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "hani-yacoub.renitor",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "harasya.ai-profiles",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "harcochen.dsh-vsc-integration",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "harivignesh18.open-llm",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "harshitvas1004.codelensx",
+			"action": "disable",
+			"reason": "AI 코드 리뷰와 선택적 자동 수정 적용"
+		},
+		{
+			"id": "hbyecoding.claude-dev",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "hengquworld.brotherwhale-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "heytalepazguato.event-horizon-vscode",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "hiztam.codex-history-viewer",
+			"action": "disable",
+			"reason": "Codex CLI 및 Claude Code 세션 검색 및 재개"
+		},
+		{
+			"id": "homka122.diffback",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "hopleus.hopl-agent-sessions",
+			"action": "disable",
+			"reason": "Claude Code·Codex·OpenCode 대화 세션 재개"
+		},
+		{
+			"id": "hubspire.hubai",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "huxon.relaycode-huxon",
+			"action": "disable",
+			"reason": "편집기 안에서 AI 코딩 채팅·작업 계획·파일 편집"
+		},
+		{
+			"id": "huykira.kira-vscode",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "hynexia.command-center-for-claude-code",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "hypergraph-ai.hypergraph-ai",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "iammrait.vultr-kimi-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ibm.wca-core",
+			"action": "disable",
+			"reason": "IBM watsonx Code Assistant의 AI 코드 생성 및 코드 설명"
+		},
+		{
+			"id": "idnayfla.pantheon",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "iliketocode2.owui-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "industrialdata.infer",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "inkmap.warmpass-vscode",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "innocentmanda.groq-coder",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "innovayse.sonik",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "inthepond.agent-view-for-claude-code",
+			"action": "disable",
+			"reason": "편집기에서 Claude Code 에이전트 실행 및 관리"
+		},
+		{
+			"id": "itv3.zlfcode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ivol.ivol-code-agent-5",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "jaccon.lmstudio-connector",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "jackos.mdl",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "jackos.mdl-ai",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "jackos.mdlab",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "jamesmithiga.history-for-claude-code",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "jaseci-labs.jaccoder",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "jel1yspot.manual-reviewer",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "jetbrains.jetbrains-ai-assistant",
+			"action": "disable",
+			"reason": "JetBrains AI Assistant의 코드 줄·블록 완성 및 채팅"
+		},
+		{
+			"id": "jiniai.jinicode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "joelabenhaim.aicode-ja",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "johnhom.acp-pilot",
+			"action": "disable",
+			"reason": "ACP 호환 AI 코딩 에이전트를 편집기 채팅에서 이용"
+		},
+		{
+			"id": "joouis.agent-maestro",
+			"action": "disable",
+			"reason": "외부 코딩 클라이언트에서 VS Code의 GitHub Copilot 모델 사용"
+		},
+		{
+			"id": "jovyan-ai.jovyan",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kade.kade",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kagan.kagan-vscode",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kaiwood.tauren",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kanetu.inline-autocomplete",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kazizillani.cat-cli",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ketecode.kete-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kethirabalantvl.ai-product-builder",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "khaosai.khaosai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kilocode.kilo-code",
+			"action": "disable",
+			"reason": "Kilo Code의 AI 코드 생성 및 에이전트 기반 편집"
+		},
+		{
+			"id": "kiteco.kite",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kjnjkn.gpt-code-antigravity",
+			"action": "disable",
+			"reason": "GPT-Code Agent의 AI 코드 생성 및 작업공간 편집"
+		},
+		{
+			"id": "klaatai.klaatai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "koarthur.opencode-harness",
+			"action": "disable",
+			"reason": "OpenCode 코딩 에이전트 채팅 및 변경 비교"
+		},
+		{
+			"id": "kodikas-nl.cockpit-claude-code-daemon",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kodu-ai.claude-dev-experimental",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "korpforge.korp",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kristianshin.harvi-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "krnlcode.krnl-code",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "krugercorp.kode-x",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kryzen.kryzen",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kternai.codegenie-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "kuarkdev.kuark-studio-ext",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "l3aro.opencode-connector",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "laabam.lobs-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "leesiwal.tierkit-vscode",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "leoustc.remote-agent-manager",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "lianues.limcode",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "linkinsightlab.klaude",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "linma.claude-sessions-manager",
+			"action": "disable",
+			"reason": "Claude Code 세션 재개 및 실행 권한 모드 설정"
+		},
+		{
+			"id": "liuhualiang.luban",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ljx.cc-session-manager",
+			"action": "disable",
+			"reason": "Claude Code 세션 접근·재개 또는 분기 실행 기능"
+		},
+		{
+			"id": "lntvan166.claudegate",
+			"action": "disable",
+			"reason": "Claude Code가 생성한 파일 변경 검토 및 적용"
+		},
+		{
+			"id": "localix.localix-code",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "localkeepai.local-keep-ai-cursor",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "localnest.localnest-antigravity",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "locofy.locofy-extension",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "locofy.locofy-vs-code-extension",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "lorikeetsecurity.lory",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "lucacicii.herdr-core-bridge",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "lucasdonordeste.claude-control",
+			"action": "disable",
+			"reason": "Claude Control에서 Claude Code 세션 재개 및 권한 설정"
+		},
+		{
+			"id": "lucasdonordeste.claude-control-panel",
+			"action": "disable",
+			"reason": "Claude Control Panel에서 Claude Code 세션 재개 및 권한 설정"
+		},
+		{
+			"id": "luno.codes",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "lunoweb.luno-for-cc",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "m4gshm.tlc",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "macdara.cornerman",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "machadodecastro.bunker",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "maheesh09.forkpoint",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "maheshrajpurohit.kae-codeassist",
+			"action": "disable",
+			"reason": "OpenAI·Claude 등 모델 기반 인라인 코드 제안"
+		},
+		{
+			"id": "mainul-islam.tiermux",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "makehub.makehub-dev",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "manas-chaurasia.codepilot",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mangaba-ai.mangaba-ai",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mann1x.cerebriline",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "marklarmarklar.fetchcoder-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "marlirukmana.omni-coder",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "marscode.marscode-extension",
+			"action": "disable",
+			"reason": "TRAE Extension(구 MarsCode)의 AI 코드 완성 및 수정 제안"
+		},
+		{
+			"id": "mathias82.hushavyr",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "matis-dev.coordiner",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "matterai.axon-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "maxrall-inc.nexrall-coding",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mdzie.mike-koding-extension",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "megabrain.code-factory",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "meherub-hossain-yemon.codebuddy",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "meherubhossainyemon.codebuddy",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mel.openmel",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mentrexai.mentrex",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "meshintelligenttechnologiesinc.pieces-vscode",
+			"action": "disable",
+			"reason": "Pieces의 AI 코드 재사용 지원 및 코드 문제 해결"
+		},
+		{
+			"id": "methil.mosaic-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "methodox.claude-code-sessions-history",
+			"action": "disable",
+			"reason": "Claude Code 대화 검색 및 터미널 세션 재개"
+		},
+		{
+			"id": "microchip.mplab-ai-coding-assistant",
+			"action": "disable",
+			"reason": "MPLAB의 AI 코드 생성·리뷰·수정·설명"
+		},
+		{
+			"id": "mijocodeextension.mijo-code",
+			"action": "disable",
+			"reason": "코딩 에이전트가 현재 작업공간의 파일을 작성하고 수정"
+		},
+		{
+			"id": "mikesoft.vscode-antigravity-cli-launcher",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mikesoft.vscode-codex-cli-launcher",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mikesoft.vscode-copilot-cli-launcher",
+			"action": "disable",
+			"reason": "외부 AI 코딩 도구 실행·연결 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mikesoft.vscode-grok-build-launcher",
+			"action": "disable",
+			"reason": "외부 AI 코딩 도구 실행·연결 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mikesoft.vscode-kilo-cli-launcher",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mikesoft.vscode-super-cli",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "minovativetechnologies.minovative-mind-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mirasim.mirasim",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mistralai.mistral-vibe-code",
+			"action": "disable",
+			"reason": "Mistral Vibe의 에이전트 기반 코드 작성 및 편집"
+		},
+		{
+			"id": "mjkubba.local-llm",
+			"action": "disable",
+			"reason": "편집기에서 로컬 모델 채팅과 선택한 텍스트 자동완성"
+		},
+		{
+			"id": "mkizil.mkizilai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mobsession.mobsession-vscode",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "moego0.local-tab-agent",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "monazim.codebrief",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "morvism.hooshyar",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mrakulis.opencode2-vscode-gui",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "mubinuic.ironbase",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "multi.multi",
+			"action": "disable",
+			"reason": "여러 모델과 CLI를 편집기에 연결하는 AI 코딩 에이전트"
+		},
+		{
+			"id": "multi.multi-nightly",
+			"action": "disable",
+			"reason": "Claude Code·Gemini CLI·Ollama 등을 연결하는 AI 코딩 에이전트 개발판"
+		},
+		{
+			"id": "multicoder.multicoder",
+			"action": "disable",
+			"reason": "Claude Code·Codex·OpenCode 등 ACP 코딩 에이전트의 편집기 연동"
+		},
+		{
+			"id": "mutable-ai.mutable-ai",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "najamcodes.lmagentchat",
+			"action": "disable",
+			"reason": "AI 코딩 채팅·에이전트 기능·인라인 코드 완성"
+		},
+		{
+			"id": "namdang.ollama-copilot-vscode",
+			"action": "disable",
+			"reason": "Ollama 모델 기반 인라인 코드 자동완성"
+		},
+		{
+			"id": "necdetuygur.nuopencode",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "nedonatelli.sidecar-ai",
+			"action": "disable",
+			"reason": "로컬·원격 AI 모델을 사용한 인라인 코드 완성 및 에이전트 편집"
+		},
+		{
+			"id": "nexifycode.nexify-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "nexkeys.sandbox-atlas",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "nexora-intelligence.nexora-code",
+			"action": "disable",
+			"reason": "코드베이스 채팅과 선택 코드 리뷰·오류 수정 제안"
+		},
+		{
+			"id": "nexoracoding.nexora-ai",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "nexrallcode.nexrall-code-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트가 소스 파일을 편집하고 명령 실행"
+		},
+		{
+			"id": "nextcli.nextcli",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "nidalbenyakhelf.code-humanizer",
+			"action": "disable",
+			"reason": "AI 생성 코드를 사람 작성 코드처럼 변환"
+		},
+		{
+			"id": "nirruu20.operon-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "nishithreddyp.aevi",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "niteshrghv.nitesh-chat-bridge-ai",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "nitishjt.code-review-ai",
+			"action": "disable",
+			"reason": "AI 코드 리뷰 및 수정안 적용"
+		},
+		{
+			"id": "nodecode.nodecode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "northlo.penny-vscode",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "nrigalle.claude-trace",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "nsingh2510.kodio-vscode-extension",
+			"action": "disable",
+			"reason": "외부 AI 생성 코드 조회 및 작업공간 저장"
+		},
+		{
+			"id": "nudge-dev.nudge-junior",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "nz0000.new-vscode-ai-plug-prj",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "odincodeai.odincode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "olavovieiradecarvalho.notebook-mcp-server",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ollacoder.ollacoder",
+			"action": "disable",
+			"reason": "OllaCoder의 Ollama 기반 AI 코딩 지원"
+		},
+		{
+			"id": "ollama.ollama",
+			"action": "disable",
+			"reason": "Ollama 모델을 VS Code의 AI 채팅 모델로 연결"
+		},
+		{
+			"id": "omegaapi.omegaapi-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "omercnet.vscode-acp",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "onelpawarai.zyraxon-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "openai.chatgpt",
+			"action": "disable",
+			"reason": "OpenAI Codex의 에이전트 기반 코드 작성 및 파일 수정"
+		},
+		{
+			"id": "openpencil.openpencil-vscode",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ordewell.ordewell",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ottili.alran-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ourcelium.ourcelium",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "pablolira-1982.syrus-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "pacoaldev.opencode-mcp-vscode",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "pagetovid.pagetovid-capture",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "pamir-ai.device-manager",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "paneherd.paneherd",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "parinmgajera.lyra-opencoder",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "parksubeom.claude-skills-panel",
+			"action": "disable",
+			"reason": "편집기에서 Claude Code 스킬을 실행"
+		},
+		{
+			"id": "patchwire.patchwire-vscode",
+			"action": "disable",
+			"reason": "편집기에서 원격 Claude Code 코딩 세션 실행"
+		},
+		{
+			"id": "pear-of-eyes.pear-of-eyes",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "peggco.pegg-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "personaut.personaut-extension",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "peterfangtw.squadron",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "pheretomus.session-tree-for-claude-code",
+			"action": "disable",
+			"reason": "Claude Code 세션 접근·재개 또는 분기 실행 기능"
+		},
+		{
+			"id": "phra.antigravity-discord",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "picobit.picocodeai",
+			"action": "disable",
+			"reason": "AI 코딩 채팅과 인라인 코드 자동완성 및 코드 작업"
+		},
+		{
+			"id": "pigeon.touch-grass-ide",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "pipocode.pipo-code",
+			"action": "disable",
+			"reason": "자연어 기반 코드 생성 및 코딩 에이전트 편집"
+		},
+		{
+			"id": "piuqiupiaqia.vvcode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "pixelpilotailabs.pixelpilot-copilot",
+			"action": "disable",
+			"reason": "AI 자동완성·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "pkrd.ocursor",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트의 소스 탐색·파일 편집·변경 검토"
+		},
+		{
+			"id": "plantoai.plantoai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "pointbreak.pointbreak",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "polygram.polygram",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "portermetricsinc.portercode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "poseidon-05.orcadev",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "pr-reviewer-grazitti.pr-reviewer-grazitti-v2",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "predicte.predicte",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "printagapublishingllc.pilots-studio",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "privy.privy-vscode",
+			"action": "disable",
+			"reason": "로컬 모델 기반 코드 자동완성 및 채팅"
+		},
+		{
+			"id": "profanterdev.ollama-code-completions",
+			"action": "disable",
+			"reason": "자체 Ollama 서버를 이용한 인라인 코드 완성"
+		},
+		{
+			"id": "prompteryx.prompteryx-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "prysky-studio.ai-agent-pack",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "prysky-studio.ai-multi-chat",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "pulse-dev.pulse-ai",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "puzaricloud.ai-code-review",
+			"action": "disable",
+			"reason": "AI Code Review의 로컬·원격 모델 기반 코드 리뷰 및 수정 제안"
+		},
+		{
+			"id": "puzaricloud.ai-code-review-any-model",
+			"action": "disable",
+			"reason": "AI Code Review의 로컬·원격 모델 기반 코드 리뷰 및 수정 제안"
+		},
+		{
+			"id": "pydemia.commit-defender",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "qcodex.qcodex",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "qiyefazhan.super-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "querymt.vscode-querymt",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "qwenlm.qwen-code-vscode-ide-companion",
+			"action": "disable",
+			"reason": "Qwen Code의 코딩 채팅과 파일 변경을 편집기에 연결"
+		},
+		{
+			"id": "r-spring.copy-code",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "r-spring.copy-code-buttons",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "raboo.ai-autocomplete",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ragulsundaram.agent-logbook",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ralpha.alphabot",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ram1234598766.cesium2-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "recato.recato",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "redhat.devspaces-copilot-chat-integration",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "reflexor-app.reflexor",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "revueonlabs.revueon",
+			"action": "disable",
+			"reason": "AI 코드 분석 및 에이전트의 수정안 적용"
+		},
+		{
+			"id": "riyanshitomar.code-review-extension-ai",
+			"action": "disable",
+			"reason": "AI 코드 리뷰와 변경 미리보기·수정 적용"
+		},
+		{
+			"id": "rjf-72.agent-7",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "rjf-72.warrior-forge",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "rjmacarthy.twinny",
+			"action": "disable",
+			"reason": "twinny의 로컬 모델 기반 AI 코드 완성 및 편집"
+		},
+		{
+			"id": "roboalchemist.reticle",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "roccocaruso.ai-auto-resume",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "rockuen.cli-launcher-for-claude",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "rockuen.podium",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "rooveterinaryinc.roo-cline",
+			"action": "disable",
+			"reason": "Roo Code의 기존 설치본에서 에이전트 기반 코딩 지원"
+		},
+		{
+			"id": "roychemo.billable",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "rubberduck.rubberduck-vscode",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "rubikonlabs.codeit",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ruchitha6659.ai-pair-programmer",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ryankkhalil19.many-hats",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "rytora.rytora-code",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "rytora.rytora-code-tab",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sabin.phantom-editor",
+			"action": "disable",
+			"reason": "인라인 AI 코드 완성과 에이전트의 소스 편집"
+		},
+		{
+			"id": "saboyafelipe.plan-relay",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sachalsultan006.coding-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "salesforce.agentforce-vibes-autocomplete",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sammy.sammy-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "samuelrms.omni-ai-cli",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sanskarcodes.lineloom",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "saoudrizwan.claude-dev",
+			"action": "disable",
+			"reason": "Cline의 에이전트 기반 코드 생성 및 여러 파일 수정"
+		},
+		{
+			"id": "saoudrizwan.cline-nightly",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sarathicode.sarathicode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "scalix.scalix",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "screamgxne.orchestra-ai-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "secvibe.secvibe",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "segmetriqanalytics.segmetriq-devmind",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sencercetinturk.chainforge",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sentrize.sentrize-coder",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sergeyohanyan.grok-build",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sernine.charlier",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "shahadishraq.vscode-claude-sessions",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "shallinta.piano-keys-codereview",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "shashwatmishra.smaran-ai-codex",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "shenyingjun5.openclaw",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "shoferdev.shofer",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "shrijayan.twcline",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "siffat-ahmed.ai-code-autocomplete",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "silykat.silykat",
+			"action": "disable",
+			"reason": "편집기 코드 리뷰 의견을 Claude Code에 전달하여 코드 수정 실행"
+		},
+		{
+			"id": "singhji-tech.devmind-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sirilmp.buddy",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sivanliu.dsh-vscode-sivan",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "smallcloud.codify",
+			"action": "disable",
+			"reason": "Refact의 AI 코드 생성·자동완성·코딩 에이전트"
+		},
+		{
+			"id": "smartorch.smartorch",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "solvrlabs.solvr-code-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sourcegraph.cody-ai",
+			"action": "disable",
+			"reason": "Sourcegraph Cody의 AI 코드 완성·코딩 채팅·인라인 편집"
+		},
+		{
+			"id": "sourcegraph.cody-testing",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "spej.spej-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "spentacademy.spac-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "spheretech.muster-ai-agents",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "spirit-bird-aicodex.spirit-bird-codexspaces",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sr-web-studio.opencode-unofficial",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sst-dev.opencode",
+			"action": "disable",
+			"reason": "OpenCode 코딩 에이전트를 편집기에서 실행"
+		},
+		{
+			"id": "sst-dev.opencode-v2",
+			"action": "disable",
+			"reason": "OpenCode Beta의 코딩 에이전트 채팅 및 편집기 연동"
+		},
+		{
+			"id": "statiolake.vscode-copilot-lsp",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "steelburn.ado-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "stevai.stevai-forge",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sumitkumarsingh.free-repo-agent",
+			"action": "disable",
+			"reason": "DeepSeek 등 모델 기반 코딩 에이전트·파일 편집·코드 리뷰"
+		},
+		{
+			"id": "supat-roong.claude-alts",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "supermaven.supermaven",
+			"action": "disable",
+			"reason": "Supermaven의 자동 코드 완성"
+		},
+		{
+			"id": "suprabhat-agent.suprabhat-ai-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sureshnettur.ccaia",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "suyashpandey.agents-panel-discussion",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "swarmify.swarm-ext",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "swaroopgajula.claude-terminal-sessions",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "swiftask.swiftask-chat",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "sxpt.sxpt-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "syrusai.syrus-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "szlk.solopreneur-roadmap",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "t0erun.lattice",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tabbyml.vscode-tabby",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tabnine.tabnine-vscode",
+			"action": "disable",
+			"reason": "기존 Tabnine 설치본의 AI 코드 완성 및 코딩 채팅"
+		},
+		{
+			"id": "tabnine.tabnine-vscode-self-hosted-updater",
+			"action": "disable",
+			"reason": "Tabnine Enterprise의 AI 코드 완성 및 코딩 지원"
+		},
+		{
+			"id": "tajikgpt.tajikgpt-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "talisman-platform.talisman-studio-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tanishqkancharla.opencode-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "techfutureinfo.vscode-ask-code-anything",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tempr.tempr-chat",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tencent-cloud.coding-copilot",
+			"action": "disable",
+			"reason": "Tencent Cloud CodeBuddy의 AI 코드 완성 및 여러 파일 편집"
+		},
+		{
+			"id": "tenlabs.freebird-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tenlabsau.freebird-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "testagentic.atf-vscode",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "thanksben.devin-sessions",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tharun4743.tharun",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "thealxlabs.localcode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "thelaconicguy.ollama-pilot",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "thulirlabs.agent-cockpit-vscode",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tianyn.walnut-ai-copilot",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ticketyboo-dev.ticketyboo",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "timkmecl.chatgpt",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "titouanfreville.moonlight-session-control",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tmanflan72.redemption-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tokensbd.tokens-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tonthatvu.ironcode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "toppfive.toppfive-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "touchgrasside.touch-grass-ide",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "traycer.traycer-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "trelent.trelent",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "trentmcnitt.bespoke-ai",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성·AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "truesparrow.sirji",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "trunghieu1414.antigravity-with-telegram",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tsedal.tsedal-ai",
+			"action": "disable",
+			"reason": "AI 자동완성·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tujukey-ai.tujukey-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tujukey.tujukey-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "tuvokyang.dline-preview",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "unievo.astro-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "unievo.xpilot",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "unode.unodeai",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "valrie27doek.cody-testing",
+			"action": "disable",
+			"reason": "CodeCompass AI의 함수 단위 코드 완성 및 테스트 생성"
+		},
+		{
+			"id": "vamseek.vishnubot",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vanshdev.buglens",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "varchasgopalaswamy.opennextedit",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vctors.voltcode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성·AI 자동완성·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vdevai.vdevai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vector-ai.vector-coding-agent",
+			"action": "disable",
+			"reason": "AI 에이전트의 코드베이스 탐색·파일 편집·검증"
+		},
+		{
+			"id": "vegaduta.vegaduta-vscode",
+			"action": "disable",
+			"reason": "AI 자동완성·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "velomodel.velomodel-code",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "ventisei.opencode-usage",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "verbative.verbative",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "verdentai.verdent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vibefree.vibefree-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "viber.viber",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "victorcesae.steerhouse",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vignaeshrama.airport",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vincentshipsit.kaibanboardcom",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vishalguptax.claude-manager",
+			"action": "disable",
+			"reason": "Claude Code Manager에서 채팅 또는 CLI 세션 재개"
+		},
+		{
+			"id": "visual-codecraft.codecraft-cursor-extension",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "visualstudioexptteam.vscodeintellicode",
+			"action": "disable",
+			"reason": "IntelliCode의 머신러닝 기반 코드 추천 및 줄 완성"
+		},
+		{
+			"id": "visualstudioexptteam.vscodeintellicode-completions",
+			"action": "disable",
+			"reason": "IntelliCode Completions의 머신러닝 기반 인라인 줄 완성"
+		},
+		{
+			"id": "visul.terminal-sessions",
+			"action": "disable",
+			"reason": "Claude Code·Codex 등 AI 터미널 대화 검색 및 재개"
+		},
+		{
+			"id": "vitalii4reva.git-autoreview",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vlinecorporation.vline-ai-coding-agent",
+			"action": "disable",
+			"reason": "AI 에이전트의 작업공간 파일 생성 및 편집"
+		},
+		{
+			"id": "voxshaheen-technologies.shaheenpilot-ai",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vpalgosro.dataloam",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vscodeextensiondeveloper.micropatch",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "vuquangkhtn.ai-code-review-assistant",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "walvy-triplesixxx.triplesixxx-community",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "wanvu.ai-code-review-assistant",
+			"action": "disable",
+			"reason": "AI Code Review Assistant의 자동 코드 리뷰"
+		},
+		{
+			"id": "watta-ai.watta-ai-vscode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성·AI 자동완성·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "welltestedai.fluttergpt",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "wherobots.wherobotsjobsubmit",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "willbot.orchestrator-vscode",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "windorai.windor-ai-code-reviewer",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "wolkie.ollama-gitlab-web-ide",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "wst2002.which-ai-to-use",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "wuzhengzhe.agent-resume-panel",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "wyvernsystemsllc.ai-rulebook",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정·외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "xavier-arosemena.roo-plus",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "xieshzai233.tabloom",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "xinbo-tech.thincoder-vscode",
+			"action": "disable",
+			"reason": "편집기에서 모델에 연결해 실행하는 AI 코딩 에이전트"
+		},
+		{
+			"id": "xkiro.xkcode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "xline.agent-lab",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트·어시스턴트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "xnervwang.claude-code-plus",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "xnervwang.opencode-agent-plus",
+			"action": "disable",
+			"reason": "외부 AI 코딩 도구 실행·연결 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "xpncore.xpncore-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "yaegerbomb42.omnexx",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "yashkoladiya30.fixfleet",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "yasirarafat.opencode-ai-chat",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "yohei1996.biz-agent",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "yokowasis.code-gpt",
+			"action": "disable",
+			"reason": "code-gpt의 OpenAI 기반 코딩 채팅"
+		},
+		{
+			"id": "yousefelbrolosy.project-broccoli",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "yousifabdalkarim.openagent-ai",
+			"action": "disable",
+			"reason": "AI 코딩 채팅과 단위 테스트 코드 생성"
+		},
+		{
+			"id": "youzan.zode",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zafarsyah.better-autosuggestion",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zazmic.palm-api-code-review",
+			"action": "disable",
+			"reason": "AI 코드 설명·리뷰·수정 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zazmic.palm-api-test-generator",
+			"action": "disable",
+			"reason": "Gemini 모델을 이용한 단위 테스트 코드 생성"
+		},
+		{
+			"id": "zencoderai.zencoder",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zero1tech.zerocode-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zheng404.chatbuddy",
+			"action": "disable",
+			"reason": "AI 채팅·코딩 지원 또는 외부 AI 도구 연동 기능 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zhijiewong.viber",
+			"action": "disable",
+			"reason": "AI 코드·테스트·SQL 생성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zhouchaunge.deep-copilot",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zihadhosan.openrouter-agent",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zixfel.cursorpool",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zovo.agent-session-viewer",
+			"action": "disable",
+			"reason": "외부 AI 코딩 세션 실행·연결·재개 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zrnge.navy-coder",
+			"action": "disable",
+			"reason": "AI 코딩 에이전트 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		},
+		{
+			"id": "zyoralabs.zai",
+			"action": "disable",
+			"reason": "AI 자동완성 기능을 제공하는 확장 (Open VSX 설명 기준)"
+		}
+	]
+}
